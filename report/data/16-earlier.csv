@@ -1,0 +1,11 @@
+group,records,wrong_accepted_without_check,wrong_accepted_with_check
+under 1 step,200,200,1
+straddle,200,53,0
+1 to 5 steps,200,51,0
+5 to 12 steps,200,0,0
+mild,200,173,11
+"under 1 step, noise",200,33,11
+"1 to 5 steps, noise",200,11,0
+late start,200,200,0
+under load,200,29,0
+rezeroed,200,200,200

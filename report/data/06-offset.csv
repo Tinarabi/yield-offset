@@ -1,0 +1,191 @@
+kind,name,strain_pct,stress_MPa
+record,zero set before loading,0.0,0.0
+record,zero set before loading,0.008,11.2
+record,zero set before loading,0.016,14.4
+record,zero set before loading,0.024000000000000004,17.6
+record,zero set before loading,0.032,20.8
+record,zero set before loading,0.04,24.0
+record,zero set before loading,0.04800000000000001,27.200000000000003
+record,zero set before loading,0.05600000000000001,30.400000000000002
+record,zero set before loading,0.064,33.6
+record,zero set before loading,0.07200000000000001,36.8
+record,zero set before loading,0.08,40.0
+record,zero set before loading,0.08800000000000001,43.2
+record,zero set before loading,0.09600000000000002,46.400000000000006
+record,zero set before loading,0.10400000000000001,49.60000000000001
+record,zero set before loading,0.11200000000000002,52.800000000000004
+record,zero set before loading,0.12000000000000001,56.00000000000001
+record,zero set before loading,0.128,59.20000000000001
+record,zero set before loading,0.136,62.400000000000006
+record,zero set before loading,0.14400000000000002,65.60000000000001
+record,zero set before loading,0.152,68.80000000000001
+record,zero set before loading,0.16,72.0
+record,zero set before loading,0.168,75.2
+record,zero set before loading,0.17600000000000002,78.4
+record,zero set before loading,0.184,81.60000000000001
+record,zero set before loading,0.19200000000000003,84.80000000000003
+record,zero set before loading,0.2,88.00000000000001
+record,zero set before loading,0.20800000000000002,91.2
+record,zero set before loading,0.216,94.39999999999999
+record,zero set before loading,0.22400000000000003,97.60000000000001
+record,zero set before loading,0.232,100.8
+record,zero set before loading,0.24000000000000002,104.0
+record,zero set before loading,0.248,107.2
+record,zero set before loading,0.256,110.4
+record,zero set before loading,0.26400000000000007,113.60000000000002
+record,zero set before loading,0.272,116.80000000000001
+record,zero set before loading,0.28,120.0
+record,zero set before loading,0.28800000000000003,123.2
+record,zero set before loading,0.29600000000000004,126.4
+record,zero set before loading,0.304,128.06
+record,zero set before loading,0.31200000000000006,128.18
+record,zero set before loading,0.32,128.3
+record,zero set before loading,0.328,128.42
+record,zero set before loading,0.336,128.54
+record,zero set before loading,0.34400000000000003,128.66
+record,zero set before loading,0.35200000000000004,128.78
+record,zero set before loading,0.36000000000000004,128.9
+record,zero set before loading,0.368,129.02
+record,zero set before loading,0.37600000000000006,129.14
+record,zero set before loading,0.38400000000000006,129.26
+record,zero set before loading,0.39200000000000007,129.38
+record,zero set before loading,0.4,129.5
+record,zero set before loading,0.40800000000000003,129.62
+record,zero set before loading,0.41600000000000004,129.74
+record,zero set before loading,0.42400000000000004,129.86
+record,zero set before loading,0.432,129.98
+record,zero set before loading,0.44,130.1
+record,zero set before loading,0.44800000000000006,130.22
+record,zero set before loading,0.45600000000000007,130.34
+record,zero set before loading,0.464,130.46
+record,zero set before loading,0.47200000000000003,130.58
+record,zero set before loading,0.48000000000000004,130.7
+record,zero set before loading,0.48800000000000004,130.82
+record,zero set before loading,0.496,130.94
+record,zero set before loading,0.504,131.06
+record,zero set before loading,0.512,131.18
+record,zero set before loading,0.52,131.3
+record,zero set before loading,0.5280000000000001,131.42
+record,zero set before loading,0.536,131.54
+record,zero set before loading,0.544,131.66
+record,zero set before loading,0.552,131.78
+record,zero set before loading,0.56,131.9
+record,zero set before loading,0.5680000000000001,132.02
+record,zero set before loading,0.5760000000000001,132.14
+record,zero set before loading,0.5840000000000001,132.26
+record,zero set before loading,0.5920000000000001,132.38
+record,zero set before loading,0.6,132.5
+record,zero set before loading,0.608,132.62
+record,zero set before loading,0.6160000000000001,132.74
+record,zero set before loading,0.6240000000000001,132.86
+record,zero set before loading,0.632,132.98
+record,zero set before loading,0.64,133.1
+record,zero set before loading,0.648,133.22
+record,zero set before loading,0.656,133.34
+record,zero set before loading,0.6640000000000001,133.46
+record,zero set before loading,0.672,133.58
+record,zero set before loading,0.68,133.7
+record,zero set before loading,0.6880000000000001,133.82
+record,zero set before loading,0.6960000000000001,133.94
+record,zero set before loading,0.7040000000000001,134.06
+record,zero set before loading,0.7120000000000001,134.18
+record,zero set before loading,0.7200000000000001,134.3
+record,zero set before loading,0.7280000000000001,134.42
+record,zero set before loading,0.736,134.54
+record,zero set before loading,0.744,134.66
+record,"zero set at the first sample, after the bend",0.0,0.0
+record,"zero set at the first sample, after the bend",0.008,3.200000000000001
+record,"zero set at the first sample, after the bend",0.016,6.4
+record,"zero set at the first sample, after the bend",0.024000000000000004,9.600000000000003
+record,"zero set at the first sample, after the bend",0.032,12.799999999999999
+record,"zero set at the first sample, after the bend",0.04,15.999999999999998
+record,"zero set at the first sample, after the bend",0.048,19.199999999999996
+record,"zero set at the first sample, after the bend",0.05600000000000001,22.4
+record,"zero set at the first sample, after the bend",0.064,25.6
+record,"zero set at the first sample, after the bend",0.07200000000000001,28.799999999999997
+record,"zero set at the first sample, after the bend",0.08,32.0
+record,"zero set at the first sample, after the bend",0.08800000000000001,35.2
+record,"zero set at the first sample, after the bend",0.09600000000000003,38.400000000000006
+record,"zero set at the first sample, after the bend",0.10400000000000001,41.60000000000001
+record,"zero set at the first sample, after the bend",0.11200000000000002,44.80000000000001
+record,"zero set at the first sample, after the bend",0.12000000000000001,48.00000000000001
+record,"zero set at the first sample, after the bend",0.128,51.20000000000001
+record,"zero set at the first sample, after the bend",0.136,54.40000000000001
+record,"zero set at the first sample, after the bend",0.14400000000000002,57.6
+record,"zero set at the first sample, after the bend",0.152,60.80000000000002
+record,"zero set at the first sample, after the bend",0.16,64.00000000000001
+record,"zero set at the first sample, after the bend",0.168,67.20000000000002
+record,"zero set at the first sample, after the bend",0.17600000000000002,70.4
+record,"zero set at the first sample, after the bend",0.184,73.60000000000001
+record,"zero set at the first sample, after the bend",0.19200000000000003,76.80000000000003
+record,"zero set at the first sample, after the bend",0.2,80.00000000000001
+record,"zero set at the first sample, after the bend",0.20800000000000002,83.20000000000002
+record,"zero set at the first sample, after the bend",0.216,86.4
+record,"zero set at the first sample, after the bend",0.22400000000000003,89.60000000000002
+record,"zero set at the first sample, after the bend",0.232,92.8
+record,"zero set at the first sample, after the bend",0.24000000000000002,96.0
+record,"zero set at the first sample, after the bend",0.248,99.2
+record,"zero set at the first sample, after the bend",0.256,102.4
+record,"zero set at the first sample, after the bend",0.26400000000000007,105.60000000000002
+record,"zero set at the first sample, after the bend",0.272,108.80000000000001
+record,"zero set at the first sample, after the bend",0.28,112.00000000000001
+record,"zero set at the first sample, after the bend",0.28800000000000003,115.20000000000002
+record,"zero set at the first sample, after the bend",0.29600000000000004,117.784
+record,"zero set at the first sample, after the bend",0.304,117.90400000000001
+record,"zero set at the first sample, after the bend",0.31200000000000006,118.02400000000002
+record,"zero set at the first sample, after the bend",0.32,118.14399999999999
+record,"zero set at the first sample, after the bend",0.328,118.264
+record,"zero set at the first sample, after the bend",0.336,118.384
+record,"zero set at the first sample, after the bend",0.34400000000000003,118.504
+record,"zero set at the first sample, after the bend",0.35200000000000004,118.62400000000001
+record,"zero set at the first sample, after the bend",0.36000000000000004,118.74400000000001
+record,"zero set at the first sample, after the bend",0.368,118.86400000000002
+record,"zero set at the first sample, after the bend",0.37600000000000006,118.984
+record,"zero set at the first sample, after the bend",0.38400000000000006,119.104
+record,"zero set at the first sample, after the bend",0.39200000000000007,119.224
+record,"zero set at the first sample, after the bend",0.4,119.34400000000001
+record,"zero set at the first sample, after the bend",0.40800000000000003,119.46400000000001
+record,"zero set at the first sample, after the bend",0.41600000000000004,119.58400000000002
+record,"zero set at the first sample, after the bend",0.42400000000000004,119.704
+record,"zero set at the first sample, after the bend",0.432,119.824
+record,"zero set at the first sample, after the bend",0.44,119.944
+record,"zero set at the first sample, after the bend",0.44800000000000006,120.06400000000001
+record,"zero set at the first sample, after the bend",0.45600000000000007,120.18400000000001
+record,"zero set at the first sample, after the bend",0.464,120.30400000000002
+record,"zero set at the first sample, after the bend",0.47200000000000003,120.42399999999999
+record,"zero set at the first sample, after the bend",0.48000000000000004,120.544
+record,"zero set at the first sample, after the bend",0.48800000000000004,120.664
+record,"zero set at the first sample, after the bend",0.496,120.784
+record,"zero set at the first sample, after the bend",0.504,120.90400000000001
+record,"zero set at the first sample, after the bend",0.512,121.02400000000002
+record,"zero set at the first sample, after the bend",0.52,121.14400000000002
+record,"zero set at the first sample, after the bend",0.5280000000000001,121.264
+record,"zero set at the first sample, after the bend",0.536,121.384
+record,"zero set at the first sample, after the bend",0.544,121.504
+record,"zero set at the first sample, after the bend",0.552,121.62400000000001
+record,"zero set at the first sample, after the bend",0.56,121.74400000000001
+record,"zero set at the first sample, after the bend",0.5680000000000001,121.86399999999999
+record,"zero set at the first sample, after the bend",0.5760000000000001,121.984
+record,"zero set at the first sample, after the bend",0.5840000000000001,122.104
+record,"zero set at the first sample, after the bend",0.5920000000000001,122.224
+record,"zero set at the first sample, after the bend",0.6,122.34400000000001
+record,"zero set at the first sample, after the bend",0.608,122.46400000000001
+record,"zero set at the first sample, after the bend",0.6160000000000001,122.58400000000002
+record,"zero set at the first sample, after the bend",0.6240000000000001,122.704
+record,"zero set at the first sample, after the bend",0.632,122.824
+record,"zero set at the first sample, after the bend",0.64,122.944
+record,"zero set at the first sample, after the bend",0.648,123.06400000000001
+record,"zero set at the first sample, after the bend",0.656,123.18400000000001
+record,"zero set at the first sample, after the bend",0.6640000000000001,123.30400000000002
+record,"zero set at the first sample, after the bend",0.672,123.42399999999999
+record,"zero set at the first sample, after the bend",0.68,123.544
+record,"zero set at the first sample, after the bend",0.6880000000000001,123.664
+record,"zero set at the first sample, after the bend",0.6960000000000001,123.784
+record,"zero set at the first sample, after the bend",0.7040000000000001,123.90400000000001
+record,"zero set at the first sample, after the bend",0.7120000000000001,124.02400000000002
+record,"zero set at the first sample, after the bend",0.7200000000000001,124.14400000000002
+record,"zero set at the first sample, after the bend",0.7280000000000001,124.264
+record,"zero set at the first sample, after the bend",0.736,124.384
+record,"zero set at the first sample, after the bend",0.744,124.504
+reading,"material, 200 GPa offset line",0.255,110.00000000000003
+reading,"cut record, 40 GPa offset line",0.5021922077922079,120.87688311688312

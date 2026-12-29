@@ -1,0 +1,617 @@
+{
+  "kind": "simulated",
+  "seed": 9102611,
+  "delta": 0.002,
+  "ratio": 0.7,
+  "wrong": "modulus error above 5%",
+  "strata": [
+    {
+      "stratum": "resolved",
+      "law": "bilinear, first knee after 20 or more steps",
+      "curves": 200,
+      "before_accepted": 200,
+      "before_wrong": 0,
+      "accepted": 200,
+      "accepted_95": [
+        0.9811546736227333,
+        1.0
+      ],
+      "accepted_wrong": 0,
+      "accepted_wrong_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_with_softer_start": 0,
+      "largest_modulus_error": 5.551115123125783e-16,
+      "largest_offset_error": 5.551115123125783e-16,
+      "conditional": 0,
+      "abstained": 0,
+      "other": {
+        "ambiguous": 0,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 0
+      },
+      "labels": {
+        "start follows segment": 200
+      },
+      "range_known": 0,
+      "range_holds_truth": 0,
+      "half_step_accepted": 200,
+      "half_step_wrong": 0,
+      "half_step_status_changed": 0
+    },
+    {
+      "stratum": "resolved, two knees",
+      "law": "trilinear, first knee after 20 or more steps",
+      "curves": 200,
+      "before_accepted": 200,
+      "before_wrong": 0,
+      "accepted": 200,
+      "accepted_95": [
+        0.9811546736227333,
+        1.0
+      ],
+      "accepted_wrong": 0,
+      "accepted_wrong_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_with_softer_start": 0,
+      "largest_modulus_error": 8.881784197001252e-16,
+      "largest_offset_error": 6.661338147750939e-16,
+      "conditional": 0,
+      "abstained": 0,
+      "other": {
+        "ambiguous": 0,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 0
+      },
+      "labels": {
+        "start follows segment": 200
+      },
+      "range_known": 0,
+      "range_holds_truth": 0,
+      "half_step_accepted": 200,
+      "half_step_wrong": 0,
+      "half_step_status_changed": 0
+    },
+    {
+      "stratum": "resolved, noise",
+      "law": "bilinear with 0.5 to 3 MPa Gaussian noise",
+      "curves": 200,
+      "before_accepted": 115,
+      "before_wrong": 1,
+      "accepted": 114,
+      "accepted_95": [
+        0.5007048776415268,
+        0.6366567766656557
+      ],
+      "accepted_wrong": 1,
+      "accepted_wrong_95": [
+        0.0008831687156009805,
+        0.02777370439789293
+      ],
+      "accepted_with_softer_start": 1,
+      "largest_modulus_error": 0.05753583557561792,
+      "largest_offset_error": 0.03248063507269083,
+      "conditional": 1,
+      "abstained": 85,
+      "other": {
+        "ambiguous": 85,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 0
+      },
+      "labels": {
+        "no segment": 85,
+        "softer start": 1,
+        "start follows segment": 113,
+        "start not testable": 1
+      },
+      "range_known": 1,
+      "range_holds_truth": 1,
+      "half_step_accepted": 113,
+      "half_step_wrong": 4,
+      "half_step_status_changed": 27
+    },
+    {
+      "stratum": "under 1 step",
+      "law": "first knee at 0.1 to 1 step, 2 to 8 times as steep",
+      "curves": 200,
+      "before_accepted": 200,
+      "before_wrong": 200,
+      "accepted": 1,
+      "accepted_95": [
+        0.0008831687156009805,
+        0.02777370439789293
+      ],
+      "accepted_wrong": 1,
+      "accepted_wrong_95": [
+        0.0008831687156009805,
+        0.02777370439789293
+      ],
+      "accepted_with_softer_start": 0,
+      "largest_modulus_error": 0.6310107094464666,
+      "largest_offset_error": 0.11829982523907434,
+      "conditional": 199,
+      "abstained": 0,
+      "other": {
+        "ambiguous": 0,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 0
+      },
+      "labels": {
+        "start follows segment": 1,
+        "steeper start": 119,
+        "unseen start": 80
+      },
+      "range_known": 199,
+      "range_holds_truth": 199,
+      "half_step_accepted": 2,
+      "half_step_wrong": 2,
+      "half_step_status_changed": 1
+    },
+    {
+      "stratum": "straddle",
+      "law": "first knee 0.01 step before, on or after a sample",
+      "curves": 200,
+      "before_accepted": 53,
+      "before_wrong": 53,
+      "accepted": 0,
+      "accepted_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_wrong": 0,
+      "accepted_wrong_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_with_softer_start": 0,
+      "largest_modulus_error": null,
+      "largest_offset_error": null,
+      "conditional": 53,
+      "abstained": 147,
+      "other": {
+        "ambiguous": 147,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 0
+      },
+      "labels": {
+        "no segment": 147,
+        "steeper start": 53
+      },
+      "range_known": 53,
+      "range_holds_truth": 53,
+      "half_step_accepted": 0,
+      "half_step_wrong": 0,
+      "half_step_status_changed": 18
+    },
+    {
+      "stratum": "1 to 5 steps",
+      "law": "first knee at 1 to 5 steps, 2 to 8 times as steep",
+      "curves": 200,
+      "before_accepted": 51,
+      "before_wrong": 51,
+      "accepted": 0,
+      "accepted_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_wrong": 0,
+      "accepted_wrong_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_with_softer_start": 0,
+      "largest_modulus_error": null,
+      "largest_offset_error": null,
+      "conditional": 51,
+      "abstained": 149,
+      "other": {
+        "ambiguous": 149,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 0
+      },
+      "labels": {
+        "no segment": 149,
+        "steeper start": 51
+      },
+      "range_known": 51,
+      "range_holds_truth": 51,
+      "half_step_accepted": 0,
+      "half_step_wrong": 0,
+      "half_step_status_changed": 25
+    },
+    {
+      "stratum": "5 to 12 steps",
+      "law": "first knee at 5 to 12 steps, 2 to 8 times as steep",
+      "curves": 200,
+      "before_accepted": 0,
+      "before_wrong": 0,
+      "accepted": 0,
+      "accepted_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_wrong": 0,
+      "accepted_wrong_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_with_softer_start": 0,
+      "largest_modulus_error": null,
+      "largest_offset_error": null,
+      "conditional": 0,
+      "abstained": 200,
+      "other": {
+        "ambiguous": 200,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 0
+      },
+      "labels": {
+        "no segment": 200
+      },
+      "range_known": 0,
+      "range_holds_truth": 0,
+      "half_step_accepted": 0,
+      "half_step_wrong": 0,
+      "half_step_status_changed": 0
+    },
+    {
+      "stratum": "mild",
+      "law": "first knee at 0.1 to 12 steps, 1.05 to 1.4 times as steep",
+      "curves": 200,
+      "before_accepted": 175,
+      "before_wrong": 173,
+      "accepted": 11,
+      "accepted_95": [
+        0.03098534170345884,
+        0.09578699877230841
+      ],
+      "accepted_wrong": 11,
+      "accepted_wrong_95": [
+        0.03098534170345884,
+        0.09578699877230841
+      ],
+      "accepted_with_softer_start": 0,
+      "largest_modulus_error": 0.27246603150545967,
+      "largest_offset_error": 0.005172276242330964,
+      "conditional": 164,
+      "abstained": 25,
+      "other": {
+        "ambiguous": 25,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 0
+      },
+      "labels": {
+        "no segment": 25,
+        "start follows segment": 11,
+        "steeper start": 163,
+        "unseen start": 1
+      },
+      "range_known": 164,
+      "range_holds_truth": 164,
+      "half_step_accepted": 9,
+      "half_step_wrong": 9,
+      "half_step_status_changed": 13
+    },
+    {
+      "stratum": "under 1 step, noise",
+      "law": "as under 1 step, with 0.5 to 3 MPa Gaussian noise",
+      "curves": 200,
+      "before_accepted": 33,
+      "before_wrong": 33,
+      "accepted": 11,
+      "accepted_95": [
+        0.03098534170345884,
+        0.09578699877230841
+      ],
+      "accepted_wrong": 11,
+      "accepted_wrong_95": [
+        0.03098534170345884,
+        0.09578699877230841
+      ],
+      "accepted_with_softer_start": 0,
+      "largest_modulus_error": 0.7276029360787528,
+      "largest_offset_error": 0.2785997661874742,
+      "conditional": 22,
+      "abstained": 167,
+      "other": {
+        "ambiguous": 167,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 0
+      },
+      "labels": {
+        "no segment": 167,
+        "start follows segment": 11,
+        "steeper start": 17,
+        "unseen start": 5
+      },
+      "range_known": 22,
+      "range_holds_truth": 22,
+      "half_step_accepted": 11,
+      "half_step_wrong": 11,
+      "half_step_status_changed": 20
+    },
+    {
+      "stratum": "1 to 5 steps, noise",
+      "law": "as 1 to 5 steps, with 0.5 to 3 MPa Gaussian noise",
+      "curves": 200,
+      "before_accepted": 11,
+      "before_wrong": 11,
+      "accepted": 0,
+      "accepted_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_wrong": 0,
+      "accepted_wrong_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_with_softer_start": 0,
+      "largest_modulus_error": null,
+      "largest_offset_error": null,
+      "conditional": 11,
+      "abstained": 189,
+      "other": {
+        "ambiguous": 188,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 1
+      },
+      "labels": {
+        "no segment": 188,
+        "steeper start": 11,
+        "unseen start": 1
+      },
+      "range_known": 11,
+      "range_holds_truth": 10,
+      "half_step_accepted": 0,
+      "half_step_wrong": 0,
+      "half_step_status_changed": 10
+    },
+    {
+      "stratum": "late start",
+      "law": "first samples dropped, original zero kept",
+      "curves": 200,
+      "before_accepted": 200,
+      "before_wrong": 200,
+      "accepted": 0,
+      "accepted_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_wrong": 0,
+      "accepted_wrong_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_with_softer_start": 0,
+      "largest_modulus_error": null,
+      "largest_offset_error": null,
+      "conditional": 200,
+      "abstained": 0,
+      "other": {
+        "ambiguous": 0,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 0
+      },
+      "labels": {
+        "unseen start": 200
+      },
+      "range_known": 200,
+      "range_holds_truth": 200,
+      "half_step_accepted": 0,
+      "half_step_wrong": 0,
+      "half_step_status_changed": 0
+    },
+    {
+      "stratum": "rezeroed",
+      "law": "first samples dropped, then strain and stress set to zero",
+      "curves": 200,
+      "before_accepted": 200,
+      "before_wrong": 200,
+      "accepted": 200,
+      "accepted_95": [
+        0.9811546736227333,
+        1.0
+      ],
+      "accepted_wrong": 200,
+      "accepted_wrong_95": [
+        0.9811546736227333,
+        1.0
+      ],
+      "accepted_with_softer_start": 0,
+      "largest_modulus_error": 0.874940339876631,
+      "largest_offset_error": 0.5105590231400958,
+      "conditional": 0,
+      "abstained": 0,
+      "other": {
+        "ambiguous": 0,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 0
+      },
+      "labels": {
+        "start follows segment": 200
+      },
+      "range_known": 0,
+      "range_holds_truth": 0,
+      "half_step_accepted": 200,
+      "half_step_wrong": 200,
+      "half_step_status_changed": 0
+    },
+    {
+      "stratum": "under load",
+      "law": "zero strain set after 2 to 40 MPa on the first branch",
+      "curves": 200,
+      "before_accepted": 29,
+      "before_wrong": 29,
+      "accepted": 0,
+      "accepted_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_wrong": 0,
+      "accepted_wrong_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_with_softer_start": 0,
+      "largest_modulus_error": null,
+      "largest_offset_error": null,
+      "conditional": 29,
+      "abstained": 171,
+      "other": {
+        "ambiguous": 171,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 0
+      },
+      "labels": {
+        "no segment": 171,
+        "steeper start": 29
+      },
+      "range_known": 29,
+      "range_holds_truth": 29,
+      "half_step_accepted": 0,
+      "half_step_wrong": 0,
+      "half_step_status_changed": 1
+    },
+    {
+      "stratum": "under load, resolved",
+      "law": "the same missing load, then 20 or more steps of that branch",
+      "curves": 200,
+      "before_accepted": 200,
+      "before_wrong": 0,
+      "accepted": 0,
+      "accepted_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_wrong": 0,
+      "accepted_wrong_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_with_softer_start": 0,
+      "largest_modulus_error": null,
+      "largest_offset_error": null,
+      "conditional": 200,
+      "abstained": 0,
+      "other": {
+        "ambiguous": 0,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 0
+      },
+      "labels": {
+        "unseen start": 200
+      },
+      "range_known": 200,
+      "range_holds_truth": 200,
+      "half_step_accepted": 0,
+      "half_step_wrong": 0,
+      "half_step_status_changed": 0
+    },
+    {
+      "stratum": "softer start",
+      "law": "first 1 to 8 steps at 0.2 to 0.8 of the modulus",
+      "curves": 200,
+      "before_accepted": 200,
+      "before_wrong": 0,
+      "accepted": 200,
+      "accepted_95": [
+        0.9811546736227333,
+        1.0
+      ],
+      "accepted_wrong": 0,
+      "accepted_wrong_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_with_softer_start": 200,
+      "largest_modulus_error": 5.551115123125783e-16,
+      "largest_offset_error": 5.551115123125783e-16,
+      "conditional": 0,
+      "abstained": 0,
+      "other": {
+        "ambiguous": 0,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 0
+      },
+      "labels": {
+        "softer start": 200
+      },
+      "range_known": 0,
+      "range_holds_truth": 0,
+      "half_step_accepted": 200,
+      "half_step_wrong": 0,
+      "half_step_status_changed": 0
+    },
+    {
+      "stratum": "gradual",
+      "law": "Ramberg-Osgood curve, exponent 5 to 20",
+      "curves": 200,
+      "before_accepted": 195,
+      "before_wrong": 5,
+      "accepted": 181,
+      "accepted_95": [
+        0.8563983883518006,
+        0.9383368972826135
+      ],
+      "accepted_wrong": 0,
+      "accepted_wrong_95": [
+        1.7020320458977177e-18,
+        0.018845326377266575
+      ],
+      "accepted_with_softer_start": 0,
+      "largest_modulus_error": 0.02414151422233146,
+      "largest_offset_error": 0.004927681630885639,
+      "conditional": 14,
+      "abstained": 5,
+      "other": {
+        "ambiguous": 5,
+        "insufficient": 0,
+        "no_crossing": 0,
+        "multiple_crossings": 0
+      },
+      "labels": {
+        "no segment": 5,
+        "start follows segment": 181,
+        "steeper start": 14
+      },
+      "range_known": 14,
+      "range_holds_truth": 14,
+      "half_step_accepted": 183,
+      "half_step_wrong": 0,
+      "half_step_status_changed": 6
+    }
+  ],
+  "pairs": {
+    "between samples": {
+      "pairs": 100,
+      "same_status_and_label": 100,
+      "accepted": 100,
+      "largest_sample_difference_MPa": 5.684341886080802e-14
+    },
+    "before zero": {
+      "pairs": 100,
+      "same_status_and_label": 100,
+      "accepted": 100,
+      "largest_sample_difference_MPa": 1.4210854715202004e-13
+    }
+  }
+}

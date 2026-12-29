@@ -1,0 +1,13 @@
+<svg viewBox="0 0 640 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stress in MPa against strain from 0 to 0.03 percent. Four samples. The simulated law bends inside the first step, and the fitted 40 GPa line starts 8 MPa above zero." font-family="sans-serif" font-size="16" fill="#13374a">
+<rect width="640" height="350" fill="#fff"/>
+<text x="14" y="26">Stress / MPa</text><text x="330" y="26" text-anchor="middle" font-weight="bold">simulated, 101 samples</text>
+<path d="M70 290.0H590" stroke="#dde2e7"/><text x="60" y="295.0" text-anchor="end">0</text><path d="M70 232.5H590" stroke="#dde2e7"/><text x="60" y="237.5" text-anchor="end">5</text><path d="M70 175.0H590" stroke="#dde2e7"/><text x="60" y="180.0" text-anchor="end">10</text><path d="M70 117.5H590" stroke="#dde2e7"/><text x="60" y="122.5" text-anchor="end">15</text><path d="M70 60.0H590" stroke="#dde2e7"/><text x="60" y="65.0" text-anchor="end">20</text><text x="70.0" y="312" text-anchor="middle">0.00</text><text x="243.33333333333337" y="312" text-anchor="middle">0.01</text><text x="416.66666666666674" y="312" text-anchor="middle">0.02</text><text x="590.0" y="312" text-anchor="middle">0.03</text>
+<rect x="70.0" y="60" width="173.3" height="230" fill="#b5521f" opacity=".16"/>
+<text x="80" y="54" fill="#8a3a10">not resolved</text>
+<path d="M70.0 198.0L590.0 60.0" stroke="#1c9a80" stroke-width="7" opacity=".55"/>
+<polyline points="70.0,290.0 156.7,175.0 590.0,60.0" fill="none" stroke="#b03e1a" stroke-width="2.5" stroke-dasharray="7 4"/>
+<circle cx="70.0" cy="290.0" r="6" fill="#13374a"/><circle cx="243.3" cy="152.0" r="6" fill="#13374a"/><circle cx="416.7" cy="106.0" r="6" fill="#13374a"/><circle cx="590.0" cy="60.0" r="6" fill="#13374a"/>
+<text x="330" y="200" fill="#007668">wide line: 40 GPa fit</text>
+<text x="330" y="226" fill="#b03e1a">dashed: law, 200 GPa to 0.005%</text>
+<text x="330" y="252">circles: recorded samples</text>
+<text x="330" y="340" text-anchor="middle">Strain / %</text></svg>

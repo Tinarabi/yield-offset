@@ -1,0 +1,9 @@
+panel,strain_pct,stress_MPa
+material A,0.0,0.0
+material A,0.005,10.0
+material A,0.022000000000000002,16.8
+material B,0.0,0.0
+material B,0.022000000000000002,8.8
+"the file, from either",0.0,0.0
+"the file, from either",0.008,3.200000000000001
+"the file, from either",0.016,6.4

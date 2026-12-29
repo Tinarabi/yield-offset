@@ -1,0 +1,7 @@
+family,records,accepted,accepted_wrong,conditional,no_modulus
+"complete, fine load",200,189,0,11,0
+"complete, coarse load",200,92,0,37,71
+"complete, coarse strain",200,195,2,5,0
+"hidden, fine load",200,0,0,31,169
+"hidden, coarse load",200,0,0,24,176
+"hidden, coarse strain",200,0,0,25,175

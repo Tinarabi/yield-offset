@@ -1,0 +1,404 @@
+{
+ "note": "Every number quoted in README.md, article.md and report/*.md. Settings are fixed inputs and counts by design.",
+ "settings": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "10",
+  "12",
+  "16",
+  "20",
+  "30",
+  "40",
+  "50",
+  "60",
+  "70",
+  "80",
+  "81",
+  "90",
+  "95",
+  "100",
+  "101",
+  "150",
+  "160",
+  "200",
+  "201",
+  "250",
+  "400",
+  "401",
+  "600",
+  "800",
+  "801",
+  "1,000",
+  "1200",
+  "1,200",
+  "3.11",
+  "1.05",
+  "1.4",
+  "0.1",
+  "0.5",
+  "0.005",
+  "0.08",
+  "0.26",
+  "0.28",
+  "0.38",
+  "210",
+  "0.002",
+  "0.01",
+  "12",
+  "17",
+  "21",
+  "34",
+  "609",
+  "2005",
+  "016",
+  "21993433",
+  "4.0",
+  "590",
+  "0.03",
+  "99"
+ ],
+ "numbers": {
+  "material": {
+   "text": "200 GPa, 0.005%, 40 GPa, 0.3%, 1.5 GPa, 0.8%",
+   "what": "slopes and knees of the simulated material",
+   "file": "acquire.py"
+  },
+  "step": {
+   "text": "0.008%",
+   "what": "strain between samples with 101 samples",
+   "file": "acquire.py"
+  },
+  "first excess": {
+   "text": "8 MPa, 0.16 MPa",
+   "what": "second sample above the 40 GPa line through zero, and the allowance over the first step",
+   "file": "offset.py"
+  },
+  "blind": {
+   "text": "0.0001%, 160 GPa, 0.0002%",
+   "what": "steep strain that goes unseen, difference of the slopes, and step of the design positions",
+   "file": "edge.py"
+  },
+  "offset": {
+   "text": "110 MPa, 121 MPa, 0.2%",
+   "what": "offset stress of the law, and read from the record that lost its beginning, 0.2% offset",
+   "file": "hidden.py"
+  },
+  "cut start": {
+   "text": "0.0056%",
+   "what": "first sample of the drawn cut record",
+   "file": "test_acquire.py"
+  },
+  "range": {
+   "text": "84.00 to 128.15 MPa, 131.12 MPa",
+   "what": "conditional range for the hidden knee page, and the segment alone",
+   "file": "start/knee/report.json"
+  },
+  "moved": {
+   "text": "320, 305, 15, 145, 160",
+   "what": "moved records, not accepted, accepted, conditional, without a modulus",
+   "file": "acquire/phases.csv"
+  },
+  "phase 101 0 1": {
+   "text": "25, 0, 0, 25, 0",
+   "what": "records, accepted, wrong, conditional, no modulus",
+   "file": "acquire/phase_summary.csv"
+  },
+  "phase 101 1 1": {
+   "text": "25, 0, 0, 25, 0",
+   "what": "records, accepted, wrong, conditional, no modulus",
+   "file": "acquire/phase_summary.csv"
+  },
+  "phase 101 0 0": {
+   "text": "15, 0, 0, 15, 0",
+   "what": "records, accepted, wrong, conditional, no modulus",
+   "file": "acquire/phase_summary.csv"
+  },
+  "phase 101 1 0": {
+   "text": "15, 15, 15, 0, 0",
+   "what": "records, accepted, wrong, conditional, no modulus",
+   "file": "acquire/phase_summary.csv"
+  },
+  "phase 201 0 1": {
+   "text": "40, 0, 0, 40, 0",
+   "what": "records, accepted, wrong, conditional, no modulus",
+   "file": "acquire/phase_summary.csv"
+  },
+  "phase 201 1 1": {
+   "text": "40, 0, 0, 40, 0",
+   "what": "records, accepted, wrong, conditional, no modulus",
+   "file": "acquire/phase_summary.csv"
+  },
+  "phase 401 0 1": {
+   "text": "40, 0, 0, 0, 40",
+   "what": "records, accepted, wrong, conditional, no modulus",
+   "file": "acquire/phase_summary.csv"
+  },
+  "phase 401 1 1": {
+   "text": "40, 0, 0, 0, 40",
+   "what": "records, accepted, wrong, conditional, no modulus",
+   "file": "acquire/phase_summary.csv"
+  },
+  "phase 801 0 1": {
+   "text": "40, 0, 0, 0, 40",
+   "what": "records, accepted, wrong, conditional, no modulus",
+   "file": "acquire/phase_summary.csv"
+  },
+  "phase 801 1 1": {
+   "text": "40, 0, 0, 0, 40",
+   "what": "records, accepted, wrong, conditional, no modulus",
+   "file": "acquire/phase_summary.csv"
+  },
+  "positions": {
+   "text": "25, 15, 40, 40",
+   "what": "positions before and after the bend with 101 samples",
+   "file": "acquire/phases.csv"
+  },
+  "kept": {
+   "text": "160",
+   "what": "records that kept their zero, none accepted",
+   "file": "acquire/phases.csv"
+  },
+  "family complete, fine load": {
+   "text": "200, 189, 0, 0, 11, 0",
+   "what": "records, accepted, wrong, silent, conditional, no modulus",
+   "file": "acquire/summary.csv"
+  },
+  "family complete, coarse load": {
+   "text": "200, 92, 0, 0, 37, 71",
+   "what": "records, accepted, wrong, silent, conditional, no modulus",
+   "file": "acquire/summary.csv"
+  },
+  "family complete, coarse strain": {
+   "text": "200, 195, 2, 1, 5, 0",
+   "what": "records, accepted, wrong, silent, conditional, no modulus",
+   "file": "acquire/summary.csv"
+  },
+  "family hidden, fine load": {
+   "text": "200, 0, 0, 0, 31, 169",
+   "what": "records, accepted, wrong, silent, conditional, no modulus",
+   "file": "acquire/summary.csv"
+  },
+  "family hidden, coarse load": {
+   "text": "200, 0, 0, 0, 24, 176",
+   "what": "records, accepted, wrong, silent, conditional, no modulus",
+   "file": "acquire/summary.csv"
+  },
+  "family hidden, coarse strain": {
+   "text": "200, 0, 0, 0, 25, 175",
+   "what": "records, accepted, wrong, silent, conditional, no modulus",
+   "file": "acquire/summary.csv"
+  },
+  "hidden total": {
+   "text": "600, 0, 520, 80",
+   "what": "records with a steeper start: all, accepted, no modulus, conditional",
+   "file": "acquire/summary.csv"
+  },
+  "two wrong": {
+   "text": "6.2% and 9.8%, 6% and 10%",
+   "what": "errors of the two wrong acceptances",
+   "file": "acquire/records.csv"
+  },
+  "record count": {
+   "text": "1,200, 1200",
+   "what": "random records",
+   "file": "acquire/records.csv"
+  },
+  "ratio": {
+   "text": "265 of 284, 47, 400, 0.8, 2",
+   "what": "good records accepted below a ratio of 0.8, records above 2, and all grouped",
+   "file": "acquire/rounding.csv"
+  },
+  "rounded 0": {
+   "text": "0 MPa, 19 of 100",
+   "what": "wrong acceptances before the bend at this stress rounding",
+   "file": "acquire/left_over.csv"
+  },
+  "rounded 0.1": {
+   "text": "0.1 MPa, 1 of 40",
+   "what": "wrong acceptances before the bend at this stress rounding",
+   "file": "acquire/left_over.csv"
+  },
+  "rounded 0.5": {
+   "text": "0.5 MPa, 10 of 40",
+   "what": "wrong acceptances before the bend at this stress rounding",
+   "file": "acquire/left_over.csv"
+  },
+  "rounded 1": {
+   "text": "1 MPa, 0 of 40",
+   "what": "wrong acceptances before the bend at this stress rounding",
+   "file": "acquire/left_over.csv"
+  },
+  "rounded 2": {
+   "text": "2 MPa, 23 of 40",
+   "what": "wrong acceptances before the bend at this stress rounding",
+   "file": "acquire/left_over.csv"
+  },
+  "speed 100 100": {
+   "text": "49 of 60, 100, 100, 1",
+   "what": "records accepted at this sampling rate, and wrong ones",
+   "file": "acquire/speed.csv"
+  },
+  "speed 200 200": {
+   "text": "45 of 60, 200, 200, 0",
+   "what": "records accepted at this sampling rate, and wrong ones",
+   "file": "acquire/speed.csv"
+  },
+  "speed 400 400": {
+   "text": "23 of 60, 400, 400, 0",
+   "what": "records accepted at this sampling rate, and wrong ones",
+   "file": "acquire/speed.csv"
+  },
+  "speed 800 800": {
+   "text": "1 of 60, 800, 800, 0",
+   "what": "records accepted at this sampling rate, and wrong ones",
+   "file": "acquire/speed.csv"
+  },
+  "speed 800 200": {
+   "text": "45 of 60, 800, 200, 0",
+   "what": "records accepted at this sampling rate, and wrong ones",
+   "file": "acquire/speed.csv"
+  },
+  "earlier resolved": {
+   "text": "200 (0), 200 (0), 0, 0",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "earlier resolved, two knees": {
+   "text": "200 (0), 200 (0), 0, 0",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "earlier resolved, noise": {
+   "text": "115 (1), 114 (1), 1, 85",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "earlier under 1 step": {
+   "text": "200 (200), 1 (1), 199, 0",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "earlier straddle": {
+   "text": "53 (53), 0 (0), 53, 147",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "earlier 1 to 5 steps": {
+   "text": "51 (51), 0 (0), 51, 149",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "earlier 5 to 12 steps": {
+   "text": "0 (0), 0 (0), 0, 200",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "earlier mild": {
+   "text": "175 (173), 11 (11), 164, 25",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "earlier under 1 step, noise": {
+   "text": "33 (33), 11 (11), 22, 167",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "earlier 1 to 5 steps, noise": {
+   "text": "11 (11), 0 (0), 11, 189",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "earlier late start": {
+   "text": "200 (200), 0 (0), 200, 0",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "earlier rezeroed": {
+   "text": "200 (200), 200 (200), 0, 0",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "earlier under load": {
+   "text": "29 (29), 0 (0), 29, 171",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "earlier under load, resolved": {
+   "text": "200 (0), 0 (0), 200, 0",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "earlier softer start": {
+   "text": "200 (0), 200 (0), 0, 0",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "earlier gradual": {
+   "text": "195 (5), 181 (0), 14, 5",
+   "what": "accepted (wrong) before and now, conditional, abstained",
+   "file": "start/summary.json"
+  },
+  "curves": {
+   "text": "1,000, 477, 12",
+   "what": "noiseless curves with a steeper first branch, wrong before and now",
+   "file": "start/summary.json"
+  },
+  "noisy": {
+   "text": "400, 44, 11",
+   "what": "noisy hidden branches, accepted wrong before and now",
+   "file": "start/summary.json"
+  },
+  "range holds": {
+   "text": "943, 944",
+   "what": "conditional curves whose range held the law, of all conditional",
+   "file": "start/summary.json"
+  },
+  "pairs": {
+   "text": "200",
+   "what": "pairs of materials with the same samples, all given the same decision and accepted",
+   "file": "start/pairs.csv"
+  },
+  "short": {
+   "text": "119 of 150, 87.5%, 31",
+   "what": "very short first pieces accepted wrongly, largest error, conditional",
+   "file": "report/data/17-short.csv"
+  },
+  "unit": {
+   "text": "2 GPa, 1 GPa, 200 GPa, 0.2%, 0.4%, 6×10⁻⁶, 5×10⁻⁶, 1×10⁻⁶, 8×10⁻⁶, 1×10⁻⁵",
+   "what": "percent declared as fraction: apparent modulus, warning threshold, law, and true strain steps",
+   "file": "test_start.py"
+  },
+  "specimens 0.6": {
+   "text": "0.6, 7, 11",
+   "what": "ratio, specimens accepted with and without the start check",
+   "file": "measured/start.json"
+  },
+  "specimens 0.7": {
+   "text": "0.7, 5, 7",
+   "what": "ratio, specimens accepted with and without the start check",
+   "file": "measured/start.json"
+  },
+  "specimens 0.8": {
+   "text": "0.8, 4, 4",
+   "what": "ratio, specimens accepted with and without the start check",
+   "file": "measured/start.json"
+  },
+  "specimens": {
+   "text": "17, 23 and 37 MPa, 16 MPa",
+   "what": "specimens, load that the noise term would let through on two of them, and the first stress of TS05-1",
+   "file": "measured/start.json"
+  },
+  "tests": {
+   "text": "55",
+   "what": "automated tests of the study and of this report",
+   "file": "test_report.py"
+  }
+ }
+}

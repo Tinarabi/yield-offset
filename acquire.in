@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,">
+<title>Lose the first branch</title><style>
+:root{--bg:#fff;--ink:#13374a;--soft:#4c6470;--line:#d5dee2;--law:#b03e1a;--fit:#007668;--mine:#3659b8;--box:#eef4f5}
+@media(prefers-color-scheme:dark){:root{--bg:#10212a;--ink:#dfeaed;--soft:#a9bec6;--line:#2f4752;--law:#ff9c78;--fit:#5fd0b8;--mine:#9db6ff;--box:#19303b}}
+*{box-sizing:border-box}body{font:17px/1.5 system-ui;margin:0 auto;max-width:980px;padding:20px 16px 40px;color:var(--ink);background:var(--bg)}
+h1{line-height:1.2;margin:.2em 0}p{max-width:72ch;margin:.5em 0}.soft{color:var(--soft);font-size:.92rem}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px 22px;align-items:end;margin:14px 0}label{font-size:.95rem;min-width:0}
+select,button{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--soft);border-radius:4px;padding:.35em .6em}select{display:block}input[type=range]{display:block;width:100%;accent-color:var(--fit)}
+input[type=checkbox]{width:1.15em;height:1.15em;vertical-align:-.15em;accent-color:var(--fit)}:focus-visible{outline:3px solid var(--mine);outline-offset:2px}a{color:var(--fit)}
+#verdict{background:var(--box);border-left:5px solid var(--fit);padding:.7em 1em;min-height:7.2em}#verdict.bad{border-color:var(--law)}#verdict b{display:block;font-size:1.25rem}
+svg{display:block;width:100%;height:auto;margin:10px 0}svg text{fill:var(--soft);font-size:13px}
+</style></head><body>
+<p class="soft">Simulated material. Slopes of 200, 40 and 1.5 GPa, with bends at 0.005% and 0.3% strain. No measurement.</p>
+<h1>Lose the first branch</h1>
+<noscript><p>This page needs JavaScript. The main result is in <a href="../figures/lost.svg">this figure</a>.</p></noscript>
+<p>The true first modulus is 200 GPa and lasts for a very short strain. With 101 samples, move the first sample past the bend at 0.005%, then set the record to zero there. With more samples the step is too short to jump the bend.</p>
+<form id="form"><label>Samples over 0.8% strain<select id="n"></select></label>
+<label for="k">First sample <output id="ktext" for="k"></output><input id="k" type="range" min="0" max="9" step="1" value="0"></label>
+<label><input type="checkbox" id="zero"> Set strain and stress to zero at the first sample</label>
+<label for="m">Your own line through the first <output id="mtext" for="m"></output><input id="m" type="range" min="2" max="12" step="1" value="5"></label>
+<div><button type="reset">Reset</button> <button type="button" id="save">Save this record</button></div></form>
+<div id="verdict" aria-live="polite"><b id="head"></b><span id="why"></span></div>
+<div id="plot"></div>
+<p class="soft">Circles: recorded samples. Filled ones carry your line (blue, dashed). Rust: the true law, drawn where the record puts it. Wide green: the segment chosen by the program, extended back to the start. The plot shows the first part of the record only.</p>
+<p id="mine"></p>
+<p class="soft">The program's decisions are precomputed for ten starting points per step. With 101 samples, a start within the last 0.0001% strain before the bend, between two of them, fails as well. Your line is computed here. <a href="../acquire/phases.csv" download>All 320 moved records</a> · <a href="../acquire/records.csv" download>1200 rounded records</a> · <a href="../ACQUIRE.md">Design</a> · <a href="../article.md">Article</a></p>
+<script>
+const D=/*DATA*/null,$=i=>document.getElementById(i);D.samples.forEach(n=>$('n').add(new Option(n,n)));
+const N=()=>+$('n').value,K=()=>+$('k').value,Z=()=>$('zero').checked,step=()=>D.end/(N()-1),d=()=>D.decisions[`${N()} ${K()} ${+Z()}`];
+function law(x){let i=0;while(i<D.law.length-2&&x>=D.law[i+1][0])i++;const [a,p]=D.law[i],[b,q]=D.law[i+1];return p+(q-p)*(x-a)/(b-a)}
+function points(){const s=step(),out=[],x0=Z()?K()/D.starts*s:0,y0=Z()?law(x0):0;for(let i=0;i<N();i++){const x=s*(K()/D.starts+i);if(x<=D.end+1e-15)out.push([x-x0,law(x)-y0])}return out}
+function line(p){const n=p.length,a=p.reduce((s,q)=>s+q[0],0)/n,b=p.reduce((s,q)=>s+q[1],0)/n,E=p.reduce((s,q)=>s+(q[0]-a)*(q[1]-b),0)/p.reduce((s,q)=>s+(q[0]-a)**2,0);return[E,b-E*a]}
+const pc=x=>(100*x).toFixed(4)+'%',gpa=E=>(E/1000).toFixed(1)+' GPa';
+function draw(){const r=d(),p=points(),m=+$('m').value,[E,b]=line(p.slice(0,m)),lost=Z()&&r.x0>=D.law[1][0]-1e-12,wrong=r.status==='accepted'&&Math.abs(r.E/200000-1)>.05;
+ $('ktext').textContent='at '+pc(K()/D.starts*step())+' true strain';$('mtext').textContent=m+' samples';
+ $('verdict').className=wrong?'bad':'';$('head').textContent={accepted:'Accepted',conditional:'Conditional',ambiguous:'No automatic modulus',insufficient:'No automatic modulus'}[r.status]+(r.E&&r.status!=='ambiguous'?' · '+gpa(r.E):'');
+ $('why').textContent=wrong?'Wrong by a factor of five, with no warning. The record begins after the bend and starts at zero, so nothing in it can show that a steeper branch existed.':r.status==='conditional'?`The start check reports: ${r.start}. The segment is an estimate only if it is the first elastic branch.`:'Two or more samples lie on the first branch and the slope changes too early. No window passes the screen, so the program names no modulus.';
+ $('mine').textContent=`Your line through the first ${m} samples gives ${gpa(E)}. The true first modulus is 200 GPa.${lost?' No choice of samples can recover it from this record.':''}`;
+ const w=Math.max(290,$('plot').clientWidth),h=330,L=46,B=40,xm=Math.max(.0005,Math.min(.0012,12*step())),top=law(xm)*1.12,X=x=>L+x/xm*(w-L-12),Y=y=>h-B-y/top*(h-B-12);
+ let s=`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="First part of the record, stress in MPa against strain in percent">`;
+ for(let i=0;i<=4;i++){const y=top*i/4.5,x=xm*i/4;s+=`<line x1="${L}" x2="${w-12}" y1="${Y(y)}" y2="${Y(y)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(y)+4}" text-anchor="end">${y.toFixed(0)}</text><text x="${X(x)}" y="${h-B+18}" text-anchor="${i===4?'end':'middle'}">${(100*x).toFixed(3)}</text>`}
+ s+=`<text x="${(L+w)/2}" y="${h-4}" text-anchor="middle">Recorded strain (%)</text><text x="4" y="14">MPa</text><clipPath id="c"><rect x="${L}" y="4" width="${w-L-12}" height="${h-B-4}"/></clipPath><g clip-path="url(#c)">`;
+ const x0=Z()?r.x0:0,y0=Z()?r.y0:0,L2=[0,D.law[1][0],x0+xm].map(x=>[x-x0,law(x)-y0]);
+ if(r.E)s+=`<path id="fit" d="M${X(0)} ${Y(r.b)}L${X(xm)} ${Y(r.b+r.E*xm)}" stroke="var(--fit)" stroke-width="9" opacity=".45" fill="none"/>`;
+ s+=`<polyline points="${L2.map(([x,y])=>X(x)+','+Y(y)).join(' ')}" fill="none" stroke="var(--law)" stroke-width="2.5"/><path d="M${X(0)} ${Y(b)}L${X(xm)} ${Y(b+E*xm)}" stroke="var(--mine)" stroke-width="2.2" stroke-dasharray="7 5"/>`;
+ s+=p.filter(q=>q[0]<=xm*1.001).map((q,i)=>`<circle cx="${X(q[0])}" cy="${Y(q[1])}" r="5" fill="${i<m?'var(--ink)':'var(--bg)'}" stroke="var(--ink)" stroke-width="1.8"/>`).join('');
+ $('plot').innerHTML=s+'</g></svg>'}
+for(const i of ['n','k','zero','m'])$(i).addEventListener('input',draw);$('form').addEventListener('reset',()=>setTimeout(draw));addEventListener('resize',draw);
+$('save').onclick=()=>{const r=d(),[E,b]=line(points().slice(0,+$('m').value)),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({simulated:true,true_first_modulus_MPa:200000,samples:N(),first_sample_true_strain:K()/D.starts*step(),set_to_zero:Z(),decision:r.status,start:r.start,segment_MPa:r.E,your_modulus_MPa:E,your_samples:+$('m').value,strain_stress_MPa:points()},null,1)],{type:'application/json'}));a.download='record.json';a.click()};draw();
+</script></body></html>

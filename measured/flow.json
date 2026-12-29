@@ -1,0 +1,1673 @@
+{
+  "preload_MPa": null,
+  "archive_sha256": "c2bf085333e30cdcd0c318fe0a43eace6ed0ac844f775c6a876808ec9250f84f",
+  "source": "B\u00f6hnke et al., Zenodo 21993433 v2, CC BY-SA 4.0",
+  "window": 31,
+  "results": [
+    {
+      "id": "TS05-1",
+      "locked": {
+        "lo": 0.0004,
+        "hi": 0.0016,
+        "n": 6,
+        "E_MPa": 165522.02782751646,
+        "b_MPa": 16.504920816312023,
+        "crossing_status": "unique",
+        "trim_change": 0.027253650530893347,
+        "rms_MPa": 4.160787358225643,
+        "runs": 5,
+        "crossings": 1,
+        "rows": [
+          15,
+          16
+        ],
+        "strain": 0.004184603385123522,
+        "yield_MPa": 378.10490312081424,
+        "fit_rows": [
+          6,
+          11
+        ],
+        "span": 0.0010730000000000002,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "locked_rows": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sensitivity": {
+        "0.6": {
+          "status": "accepted",
+          "index": 9,
+          "yield_MPa": 376.3348950898323
+        },
+        "0.8": {
+          "status": "ambiguous",
+          "index": null,
+          "yield_MPa": null
+        }
+      },
+      "locked_status": "unique",
+      "loading": [
+        4,
+        320
+      ],
+      "stopped": [
+        321,
+        "gap"
+      ],
+      "status": "accepted",
+      "warnings": [
+        "branch stopped at row 321 (gap)"
+      ],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 174863.63419600722,
+        "boundary_row": 9,
+        "boundary_strain": 0.0009985,
+        "possible_toe": false
+      },
+      "valid_count": 59,
+      "eligible_count": 6,
+      "score_only": {
+        "index": 19,
+        "lo": 0.0001,
+        "hi": 0.0014,
+        "E_MPa": 176082.56549443476,
+        "fit_rows": [
+          5,
+          10
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          15,
+          16
+        ],
+        "yield_MPa": 375.7530373899227,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "proposal": {
+        "index": 9,
+        "lo": 0.0,
+        "hi": 0.0012,
+        "E_MPa": 172771.03239630494,
+        "fit_rows": [
+          4,
+          9
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          15,
+          16
+        ],
+        "yield_MPa": 376.3348950898323,
+        "reasons": []
+      },
+      "auto": {
+        "index": 9,
+        "lo": 0.0,
+        "hi": 0.0012,
+        "E_MPa": 172771.03239630494,
+        "fit_rows": [
+          4,
+          9
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          15,
+          16
+        ],
+        "yield_MPa": 376.3348950898323,
+        "reasons": []
+      }
+    },
+    {
+      "id": "TS05-2",
+      "locked": {
+        "lo": 0.0004,
+        "hi": 0.0016,
+        "n": 5,
+        "E_MPa": 153586.15439622602,
+        "b_MPa": 44.72326792329284,
+        "crossing_status": "unique",
+        "trim_change": 0.48616879086062337,
+        "rms_MPa": 9.132570502208955,
+        "runs": 3,
+        "crossings": 1,
+        "rows": [
+          15,
+          16
+        ],
+        "strain": 0.004187061458267478,
+        "yield_MPa": 380.625626726797,
+        "fit_rows": [
+          7,
+          11
+        ],
+        "span": 0.0009421,
+        "reasons": [
+          "extends beyond early stiffness limit",
+          "sensitive to endpoint removal",
+          "large relative residual"
+        ]
+      },
+      "locked_rows": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sensitivity": {
+        "0.6": {
+          "status": "accepted",
+          "index": 1,
+          "yield_MPa": 377.66414848902224
+        },
+        "0.8": {
+          "status": "ambiguous",
+          "index": null,
+          "yield_MPa": null
+        }
+      },
+      "locked_status": "unique",
+      "loading": [
+        4,
+        321
+      ],
+      "stopped": [
+        322,
+        "gap"
+      ],
+      "status": "ambiguous",
+      "warnings": [
+        "branch stopped at row 322 (gap)",
+        "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+      ],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 175901.2276189956,
+        "boundary_row": 8,
+        "boundary_strain": 0.0007955,
+        "possible_toe": false
+      },
+      "valid_count": 55,
+      "eligible_count": 0,
+      "score_only": {
+        "index": 1,
+        "lo": 0.0001,
+        "hi": 0.001,
+        "E_MPa": 171418.7297038895,
+        "fit_rows": [
+          5,
+          9
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          15,
+          16
+        ],
+        "yield_MPa": 377.66414848902224,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "proposal": null,
+      "auto": null
+    },
+    {
+      "id": "TS05-3",
+      "locked": null,
+      "locked_rows": [],
+      "sensitivity": {
+        "0.6": {
+          "status": "insufficient",
+          "index": null,
+          "yield_MPa": null
+        },
+        "0.8": {
+          "status": "insufficient",
+          "index": null,
+          "yield_MPa": null
+        }
+      },
+      "locked_status": "need five samples per window",
+      "loading": [
+        4,
+        6
+      ],
+      "stopped": [
+        7,
+        "unloading or duplicate"
+      ],
+      "status": "insufficient",
+      "warnings": [
+        "branch stopped at row 7 (unloading or duplicate)",
+        "automatic insufficient \u00b7 need five samples per window"
+      ],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 0.0,
+        "boundary_row": null,
+        "boundary_strain": null,
+        "possible_toe": false
+      },
+      "valid_count": 0,
+      "eligible_count": 0,
+      "score_only": null,
+      "proposal": null,
+      "auto": null
+    },
+    {
+      "id": "TS05-4",
+      "locked": null,
+      "locked_rows": [],
+      "sensitivity": {
+        "0.6": {
+          "status": "insufficient",
+          "index": null,
+          "yield_MPa": null
+        },
+        "0.8": {
+          "status": "insufficient",
+          "index": null,
+          "yield_MPa": null
+        }
+      },
+      "locked_status": "need five samples per window",
+      "loading": [
+        4,
+        4
+      ],
+      "stopped": [
+        5,
+        "unloading or duplicate"
+      ],
+      "status": "insufficient",
+      "warnings": [
+        "branch stopped at row 5 (unloading or duplicate)",
+        "automatic insufficient \u00b7 need five samples per window"
+      ],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 0.0,
+        "boundary_row": null,
+        "boundary_strain": null,
+        "possible_toe": false
+      },
+      "valid_count": 0,
+      "eligible_count": 0,
+      "score_only": null,
+      "proposal": null,
+      "auto": null
+    },
+    {
+      "id": "TS05-5",
+      "locked": null,
+      "locked_rows": [],
+      "sensitivity": {
+        "0.6": {
+          "status": "insufficient",
+          "index": null,
+          "yield_MPa": null
+        },
+        "0.8": {
+          "status": "insufficient",
+          "index": null,
+          "yield_MPa": null
+        }
+      },
+      "locked_status": "need five samples per window",
+      "loading": [
+        4,
+        4
+      ],
+      "stopped": [
+        5,
+        "unloading or duplicate"
+      ],
+      "status": "insufficient",
+      "warnings": [
+        "branch stopped at row 5 (unloading or duplicate)",
+        "automatic insufficient \u00b7 need five samples per window"
+      ],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 0.0,
+        "boundary_row": null,
+        "boundary_strain": null,
+        "possible_toe": false
+      },
+      "valid_count": 0,
+      "eligible_count": 0,
+      "score_only": null,
+      "proposal": null,
+      "auto": null
+    },
+    {
+      "id": "TS08-1",
+      "locked": {
+        "lo": 0.0004,
+        "hi": 0.0016,
+        "n": 5,
+        "E_MPa": 148490.51041263362,
+        "b_MPa": 154.07857167427133,
+        "crossing_status": "unique",
+        "trim_change": -0.13771128786604858,
+        "rms_MPa": 9.702931829418953,
+        "runs": 3,
+        "crossings": 1,
+        "rows": [
+          14,
+          15
+        ],
+        "strain": 0.003637829326664069,
+        "yield_MPa": 397.280684359399,
+        "fit_rows": [
+          6,
+          10
+        ],
+        "span": 0.0007738999999999999,
+        "reasons": [
+          "extends beyond early stiffness limit",
+          "sensitive to endpoint removal",
+          "large relative residual"
+        ]
+      },
+      "locked_rows": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sensitivity": {
+        "0.6": {
+          "status": "ambiguous",
+          "index": null,
+          "yield_MPa": null
+        },
+        "0.8": {
+          "status": "ambiguous",
+          "index": null,
+          "yield_MPa": null
+        }
+      },
+      "locked_status": "unique",
+      "loading": [
+        4,
+        342
+      ],
+      "stopped": [
+        343,
+        "gap"
+      ],
+      "status": "ambiguous",
+      "warnings": [
+        "branch stopped at row 343 (gap)",
+        "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+      ],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 166195.28365600703,
+        "boundary_row": 7,
+        "boundary_strain": 0.0005106,
+        "possible_toe": false
+      },
+      "valid_count": 49,
+      "eligible_count": 0,
+      "score_only": {
+        "index": 27,
+        "lo": 0.0,
+        "hi": 0.0016,
+        "E_MPa": 159637.43122232135,
+        "fit_rows": [
+          4,
+          10
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          14,
+          15
+        ],
+        "yield_MPa": 396.6884679366687,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "proposal": null,
+      "auto": null
+    },
+    {
+      "id": "TS08-2",
+      "locked": {
+        "lo": 0.0004,
+        "hi": 0.0016,
+        "n": 7,
+        "E_MPa": 183388.43079726328,
+        "b_MPa": 43.10291196616137,
+        "crossing_status": "unique",
+        "trim_change": 0.20404246074964183,
+        "rms_MPa": 11.876647015351606,
+        "runs": 3,
+        "crossings": 1,
+        "rows": [
+          16,
+          17
+        ],
+        "strain": 0.00391189176006622,
+        "yield_MPa": 393.72174169892327,
+        "fit_rows": [
+          6,
+          12
+        ],
+        "span": 0.00118345,
+        "reasons": [
+          "extends beyond early stiffness limit",
+          "sensitive to endpoint removal",
+          "large relative residual"
+        ]
+      },
+      "locked_rows": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sensitivity": {
+        "0.6": {
+          "status": "accepted",
+          "index": 0,
+          "yield_MPa": 392.7871153066919
+        },
+        "0.8": {
+          "status": "ambiguous",
+          "index": null,
+          "yield_MPa": null
+        }
+      },
+      "locked_status": "unique",
+      "loading": [
+        4,
+        343
+      ],
+      "stopped": [
+        344,
+        "gap"
+      ],
+      "status": "accepted",
+      "warnings": [
+        "branch stopped at row 344 (gap)"
+      ],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 205277.78970902358,
+        "boundary_row": 9,
+        "boundary_strain": 0.0009133000000000001,
+        "possible_toe": false
+      },
+      "valid_count": 67,
+      "eligible_count": 3,
+      "score_only": {
+        "index": 0,
+        "lo": 0.0,
+        "hi": 0.001,
+        "E_MPa": 196195.20207144885,
+        "fit_rows": [
+          4,
+          9
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          16,
+          17
+        ],
+        "yield_MPa": 392.7871153066919,
+        "reasons": []
+      },
+      "proposal": {
+        "index": 0,
+        "lo": 0.0,
+        "hi": 0.001,
+        "E_MPa": 196195.20207144885,
+        "fit_rows": [
+          4,
+          9
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          16,
+          17
+        ],
+        "yield_MPa": 392.7871153066919,
+        "reasons": []
+      },
+      "auto": {
+        "index": 0,
+        "lo": 0.0,
+        "hi": 0.001,
+        "E_MPa": 196195.20207144885,
+        "fit_rows": [
+          4,
+          9
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          16,
+          17
+        ],
+        "yield_MPa": 392.7871153066919,
+        "reasons": []
+      }
+    },
+    {
+      "id": "TS08-3",
+      "locked": {
+        "lo": 0.0004,
+        "hi": 0.0016,
+        "n": 6,
+        "E_MPa": 150953.28781552456,
+        "b_MPa": 107.29184005382731,
+        "crossing_status": "unique",
+        "trim_change": 0.056240424254949684,
+        "rms_MPa": 9.519693612650858,
+        "runs": 3,
+        "crossings": 1,
+        "rows": [
+          15,
+          16
+        ],
+        "strain": 0.003906185377870259,
+        "yield_MPa": 395.0367900292209,
+        "fit_rows": [
+          6,
+          11
+        ],
+        "span": 0.0010548000000000003,
+        "reasons": [
+          "extends beyond early stiffness limit",
+          "large relative residual"
+        ]
+      },
+      "locked_rows": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "sensitivity": {
+        "0.6": {
+          "status": "ambiguous",
+          "index": null,
+          "yield_MPa": null
+        },
+        "0.8": {
+          "status": "ambiguous",
+          "index": null,
+          "yield_MPa": null
+        }
+      },
+      "locked_status": "unique",
+      "loading": [
+        4,
+        343
+      ],
+      "stopped": [
+        344,
+        "gap"
+      ],
+      "status": "ambiguous",
+      "warnings": [
+        "branch stopped at row 344 (gap)",
+        "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+      ],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 184420.40228920025,
+        "boundary_row": 8,
+        "boundary_strain": 0.00077145,
+        "possible_toe": false
+      },
+      "valid_count": 59,
+      "eligible_count": 0,
+      "score_only": {
+        "index": 0,
+        "lo": 0.0,
+        "hi": 0.001,
+        "E_MPa": 183577.86181323044,
+        "fit_rows": [
+          4,
+          9
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          15,
+          16
+        ],
+        "yield_MPa": 392.17176382004084,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "proposal": null,
+      "auto": null
+    },
+    {
+      "id": "TS11-1",
+      "locked": {
+        "lo": 0.0004,
+        "hi": 0.0016,
+        "n": 5,
+        "E_MPa": 170562.50577569945,
+        "b_MPa": -29.15280005113192,
+        "crossing_status": "unique",
+        "trim_change": -0.011627265808716869,
+        "rms_MPa": 8.08308248478731,
+        "runs": 3,
+        "crossings": 1,
+        "rows": [
+          14,
+          15
+        ],
+        "strain": 0.004381332720366776,
+        "yield_MPa": 377.01327582028836,
+        "fit_rows": [
+          5,
+          9
+        ],
+        "span": 0.0009143,
+        "reasons": [
+          "extends beyond early stiffness limit",
+          "large relative residual"
+        ]
+      },
+      "locked_rows": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sensitivity": {
+        "0.6": {
+          "status": "accepted",
+          "index": 27,
+          "yield_MPa": 376.59531671832167
+        },
+        "0.8": {
+          "status": "ambiguous",
+          "index": null,
+          "yield_MPa": null
+        }
+      },
+      "locked_status": "unique",
+      "loading": [
+        4,
+        240
+      ],
+      "stopped": [
+        241,
+        "gap"
+      ],
+      "status": "ambiguous",
+      "warnings": [
+        "branch stopped at row 241 (gap)",
+        "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+      ],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 170562.50577569945,
+        "boundary_row": 8,
+        "boundary_strain": 0.00111955,
+        "possible_toe": false
+      },
+      "valid_count": 55,
+      "eligible_count": 0,
+      "score_only": {
+        "index": 76,
+        "lo": 0.0004,
+        "hi": 0.0026,
+        "E_MPa": 159841.16326495382,
+        "fit_rows": [
+          5,
+          11
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          14,
+          15
+        ],
+        "yield_MPa": 378.2928595703157,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "proposal": null,
+      "auto": null
+    },
+    {
+      "id": "TS11-2",
+      "locked": {
+        "lo": 0.0004,
+        "hi": 0.0016,
+        "n": 5,
+        "E_MPa": 182555.61646149258,
+        "b_MPa": -3.59423011697902,
+        "crossing_status": "unique",
+        "trim_change": -0.04677282818450612,
+        "rms_MPa": 5.0864845611229805,
+        "runs": 3,
+        "crossings": 1,
+        "rows": [
+          14,
+          15
+        ],
+        "strain": 0.00406703357085284,
+        "yield_MPa": 373.75435765666145,
+        "fit_rows": [
+          6,
+          10
+        ],
+        "span": 0.0009308000000000002,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "locked_rows": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sensitivity": {
+        "0.6": {
+          "status": "ambiguous",
+          "index": null,
+          "yield_MPa": null
+        },
+        "0.8": {
+          "status": "ambiguous",
+          "index": null,
+          "yield_MPa": null
+        }
+      },
+      "locked_status": "unique",
+      "loading": [
+        4,
+        244
+      ],
+      "stopped": [
+        245,
+        "gap"
+      ],
+      "status": "ambiguous",
+      "warnings": [
+        "branch stopped at row 245 (gap)",
+        "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+      ],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 201470.81300965918,
+        "boundary_row": 8,
+        "boundary_strain": 0.00086205,
+        "possible_toe": false
+      },
+      "valid_count": 55,
+      "eligible_count": 0,
+      "score_only": {
+        "index": 30,
+        "lo": 0.0003,
+        "hi": 0.0016,
+        "E_MPa": 190633.26553484297,
+        "fit_rows": [
+          5,
+          10
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          14,
+          15
+        ],
+        "yield_MPa": 373.16593215852953,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "proposal": null,
+      "auto": null
+    },
+    {
+      "id": "TS11-3",
+      "locked": null,
+      "locked_rows": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "sensitivity": {
+        "0.6": {
+          "status": "accepted",
+          "index": 9,
+          "yield_MPa": 374.0501136974376
+        },
+        "0.8": {
+          "status": "accepted",
+          "index": 9,
+          "yield_MPa": 374.0501136974376
+        }
+      },
+      "locked_status": "need five samples per window",
+      "loading": [
+        4,
+        235
+      ],
+      "stopped": [
+        236,
+        "gap"
+      ],
+      "status": "accepted",
+      "warnings": [
+        "branch stopped at row 236 (gap)"
+      ],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 167118.48257127494,
+        "boundary_row": 9,
+        "boundary_strain": 0.0012975999999999999,
+        "possible_toe": false
+      },
+      "valid_count": 52,
+      "eligible_count": 8,
+      "score_only": {
+        "index": 54,
+        "lo": 0.0,
+        "hi": 0.0022,
+        "E_MPa": 157848.80738029434,
+        "fit_rows": [
+          4,
+          11
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          15,
+          16
+        ],
+        "yield_MPa": 376.23964584900466,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "proposal": {
+        "index": 9,
+        "lo": 0.0,
+        "hi": 0.0012,
+        "E_MPa": 172258.25178280828,
+        "fit_rows": [
+          4,
+          8
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          15,
+          16
+        ],
+        "yield_MPa": 374.0501136974376,
+        "reasons": []
+      },
+      "auto": {
+        "index": 9,
+        "lo": 0.0,
+        "hi": 0.0012,
+        "E_MPa": 172258.25178280828,
+        "fit_rows": [
+          4,
+          8
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          15,
+          16
+        ],
+        "yield_MPa": 374.0501136974376,
+        "reasons": []
+      }
+    },
+    {
+      "id": "TS12-1",
+      "locked": {
+        "lo": 0.0004,
+        "hi": 0.0016,
+        "n": 5,
+        "E_MPa": 168346.80114364927,
+        "b_MPa": -51.45970858002538,
+        "crossing_status": "unique",
+        "trim_change": 0.05742195547495976,
+        "rms_MPa": 1.9023419347329371,
+        "runs": 4,
+        "crossings": 1,
+        "rows": [
+          14,
+          15
+        ],
+        "strain": 0.004430207358345354,
+        "yield_MPa": 357.657926313173,
+        "fit_rows": [
+          5,
+          9
+        ],
+        "span": 0.0009088500000000001,
+        "reasons": []
+      },
+      "locked_rows": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sensitivity": {
+        "0.6": {
+          "status": "accepted",
+          "index": 30,
+          "yield_MPa": 357.657926313173
+        },
+        "0.8": {
+          "status": "accepted",
+          "index": 18,
+          "yield_MPa": 359.0033474315998
+        }
+      },
+      "locked_status": "unique",
+      "loading": [
+        4,
+        232
+      ],
+      "stopped": null,
+      "status": "accepted",
+      "warnings": [],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 165717.47924650775,
+        "boundary_row": 9,
+        "boundary_strain": 0.0014080000000000002,
+        "possible_toe": false
+      },
+      "valid_count": 54,
+      "eligible_count": 11,
+      "score_only": {
+        "index": 48,
+        "lo": 0.0003,
+        "hi": 0.002,
+        "E_MPa": 165724.9441995416,
+        "fit_rows": [
+          5,
+          10
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          14,
+          15
+        ],
+        "yield_MPa": 358.0658218976578,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "proposal": {
+        "index": 30,
+        "lo": 0.0003,
+        "hi": 0.0016,
+        "E_MPa": 168346.80114364927,
+        "fit_rows": [
+          5,
+          9
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          14,
+          15
+        ],
+        "yield_MPa": 357.657926313173,
+        "reasons": []
+      },
+      "auto": {
+        "index": 30,
+        "lo": 0.0003,
+        "hi": 0.0016,
+        "E_MPa": 168346.80114364927,
+        "fit_rows": [
+          5,
+          9
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          14,
+          15
+        ],
+        "yield_MPa": 357.657926313173,
+        "reasons": []
+      }
+    },
+    {
+      "id": "TS12-2",
+      "locked": {
+        "lo": 0.0004,
+        "hi": 0.0016,
+        "n": 6,
+        "E_MPa": 203654.13435408272,
+        "b_MPa": -85.63868137371406,
+        "crossing_status": "unique",
+        "trim_change": -0.02436442852601728,
+        "rms_MPa": 3.0462879988634035,
+        "runs": 3,
+        "crossings": 1,
+        "rows": [
+          14,
+          15
+        ],
+        "strain": 0.0041575304616265,
+        "yield_MPa": 353.7513171313952,
+        "fit_rows": [
+          4,
+          9
+        ],
+        "span": 0.0008567000000000001,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "locked_rows": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sensitivity": {
+        "0.6": {
+          "status": "accepted",
+          "index": 10,
+          "yield_MPa": 354.7429851982294
+        },
+        "0.8": {
+          "status": "ambiguous",
+          "index": null,
+          "yield_MPa": null
+        }
+      },
+      "locked_status": "unique",
+      "loading": [
+        4,
+        234
+      ],
+      "stopped": null,
+      "status": "ambiguous",
+      "warnings": [
+        "automatic ambiguous \u00b7 extends beyond early stiffness limit / insufficient strain span"
+      ],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 195934.73892549713,
+        "boundary_row": 7,
+        "boundary_strain": 0.00094625,
+        "possible_toe": false
+      },
+      "valid_count": 57,
+      "eligible_count": 0,
+      "score_only": {
+        "index": 36,
+        "lo": 0.0,
+        "hi": 0.0018,
+        "E_MPa": 203654.13435408272,
+        "fit_rows": [
+          4,
+          9
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          14,
+          15
+        ],
+        "yield_MPa": 353.7513171313952,
+        "reasons": [
+          "extends beyond early stiffness limit",
+          "insufficient strain span"
+        ]
+      },
+      "proposal": null,
+      "auto": null
+    },
+    {
+      "id": "TS12-3",
+      "locked": {
+        "lo": 0.0004,
+        "hi": 0.0016,
+        "n": 5,
+        "E_MPa": 174481.27206085736,
+        "b_MPa": -29.102413884140304,
+        "crossing_status": "unique",
+        "trim_change": 0.1867892708862422,
+        "rms_MPa": 4.576346574946323,
+        "runs": 4,
+        "crossings": 1,
+        "rows": [
+          14,
+          15
+        ],
+        "strain": 0.004200552770721058,
+        "yield_MPa": 354.852832788314,
+        "fit_rows": [
+          6,
+          10
+        ],
+        "span": 0.0009563999999999997,
+        "reasons": [
+          "extends beyond early stiffness limit",
+          "sensitive to endpoint removal"
+        ]
+      },
+      "locked_rows": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sensitivity": {
+        "0.6": {
+          "status": "accepted",
+          "index": 18,
+          "yield_MPa": 354.9261908322934
+        },
+        "0.8": {
+          "status": "accepted",
+          "index": 0,
+          "yield_MPa": 356.8430593977303
+        }
+      },
+      "locked_status": "unique",
+      "loading": [
+        4,
+        226
+      ],
+      "stopped": null,
+      "status": "accepted",
+      "warnings": [],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 174481.27206085736,
+        "boundary_row": 9,
+        "boundary_strain": 0.00113595,
+        "possible_toe": false
+      },
+      "valid_count": 58,
+      "eligible_count": 10,
+      "score_only": {
+        "index": 80,
+        "lo": 0.0008,
+        "hi": 0.0026,
+        "E_MPa": 139308.9465326536,
+        "fit_rows": [
+          8,
+          12
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          15,
+          16
+        ],
+        "yield_MPa": 358.77519510675006,
+        "reasons": [
+          "extends beyond early stiffness limit",
+          "slope disagrees with early reference"
+        ]
+      },
+      "proposal": {
+        "index": 18,
+        "lo": 0.0,
+        "hi": 0.0014,
+        "E_MPa": 173535.72802306822,
+        "fit_rows": [
+          4,
+          9
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          14,
+          15
+        ],
+        "yield_MPa": 354.9261908322934,
+        "reasons": []
+      },
+      "auto": {
+        "index": 18,
+        "lo": 0.0,
+        "hi": 0.0014,
+        "E_MPa": 173535.72802306822,
+        "fit_rows": [
+          4,
+          9
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          14,
+          15
+        ],
+        "yield_MPa": 354.9261908322934,
+        "reasons": []
+      }
+    },
+    {
+      "id": "TS13-1",
+      "locked": {
+        "lo": 0.0004,
+        "hi": 0.0016,
+        "n": 5,
+        "E_MPa": 198308.83907926548,
+        "b_MPa": -54.156009556321834,
+        "crossing_status": "unique",
+        "trim_change": 0.09682353798755261,
+        "rms_MPa": 3.2305410593791537,
+        "runs": 4,
+        "crossings": 1,
+        "rows": [
+          13,
+          14
+        ],
+        "strain": 0.0040567179017032265,
+        "yield_MPa": 353.70932984398786,
+        "fit_rows": [
+          5,
+          9
+        ],
+        "span": 0.0007993000000000002,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "locked_rows": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sensitivity": {
+        "0.6": {
+          "status": "accepted",
+          "index": 9,
+          "yield_MPa": 355.64874492540366
+        },
+        "0.8": {
+          "status": "accepted",
+          "index": 9,
+          "yield_MPa": 355.64874492540366
+        }
+      },
+      "locked_status": "unique",
+      "loading": [
+        4,
+        225
+      ],
+      "stopped": null,
+      "status": "accepted",
+      "warnings": [],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 186638.45728644019,
+        "boundary_row": 8,
+        "boundary_strain": 0.0010757,
+        "possible_toe": false
+      },
+      "valid_count": 59,
+      "eligible_count": 3,
+      "score_only": {
+        "index": 42,
+        "lo": 0.0006,
+        "hi": 0.0018,
+        "E_MPa": 186638.45728644019,
+        "fit_rows": [
+          6,
+          10
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          13,
+          14
+        ],
+        "yield_MPa": 355.0891814814043,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "proposal": {
+        "index": 9,
+        "lo": 0.0,
+        "hi": 0.0012,
+        "E_MPa": 180199.9835903161,
+        "fit_rows": [
+          4,
+          8
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          14,
+          15
+        ],
+        "yield_MPa": 355.64874492540366,
+        "reasons": []
+      },
+      "auto": {
+        "index": 9,
+        "lo": 0.0,
+        "hi": 0.0012,
+        "E_MPa": 180199.9835903161,
+        "fit_rows": [
+          4,
+          8
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          14,
+          15
+        ],
+        "yield_MPa": 355.64874492540366,
+        "reasons": []
+      }
+    },
+    {
+      "id": "TS13-2",
+      "locked": null,
+      "locked_rows": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "sensitivity": {
+        "0.6": {
+          "status": "accepted",
+          "index": 9,
+          "yield_MPa": 354.02014903385674
+        },
+        "0.8": {
+          "status": "ambiguous",
+          "index": null,
+          "yield_MPa": null
+        }
+      },
+      "locked_status": "need five samples per window",
+      "loading": [
+        4,
+        196
+      ],
+      "stopped": [
+        197,
+        "gap"
+      ],
+      "status": "ambiguous",
+      "warnings": [
+        "branch stopped at row 197 (gap)",
+        "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+      ],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 170479.99339431716,
+        "boundary_row": 8,
+        "boundary_strain": 0.0008258,
+        "possible_toe": false
+      },
+      "valid_count": 46,
+      "eligible_count": 0,
+      "score_only": {
+        "index": 27,
+        "lo": 0.0,
+        "hi": 0.0016,
+        "E_MPa": 170422.33272140898,
+        "fit_rows": [
+          5,
+          10
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          14,
+          15
+        ],
+        "yield_MPa": 354.002475067637,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "proposal": null,
+      "auto": null
+    },
+    {
+      "id": "TS13-3",
+      "locked": {
+        "lo": 0.0004,
+        "hi": 0.0016,
+        "n": 6,
+        "E_MPa": 181774.3078141584,
+        "b_MPa": -17.542484899520957,
+        "crossing_status": "unique",
+        "trim_change": 0.04047998231002636,
+        "rms_MPa": 3.4844175475301165,
+        "runs": 3,
+        "crossings": 1,
+        "rows": [
+          13,
+          14
+        ],
+        "strain": 0.004059318468148972,
+        "yield_MPa": 356.78870421717147,
+        "fit_rows": [
+          5,
+          10
+        ],
+        "span": 0.0011326999999999995,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "locked_rows": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "sensitivity": {
+        "0.6": {
+          "status": "accepted",
+          "index": 9,
+          "yield_MPa": 355.46813888156896
+        },
+        "0.8": {
+          "status": "ambiguous",
+          "index": null,
+          "yield_MPa": null
+        }
+      },
+      "locked_status": "unique",
+      "loading": [
+        4,
+        210
+      ],
+      "stopped": null,
+      "status": "accepted",
+      "warnings": [],
+      "stiffness": {
+        "loss_ratio": 0.7,
+        "reference_MPa": 190092.41294709567,
+        "boundary_row": 8,
+        "boundary_strain": 0.0010337,
+        "possible_toe": false
+      },
+      "valid_count": 53,
+      "eligible_count": 3,
+      "score_only": {
+        "index": 21,
+        "lo": 0.0003,
+        "hi": 0.0014,
+        "E_MPa": 190092.41294709567,
+        "fit_rows": [
+          5,
+          9
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          13,
+          14
+        ],
+        "yield_MPa": 355.84854285569224,
+        "reasons": [
+          "extends beyond early stiffness limit"
+        ]
+      },
+      "proposal": {
+        "index": 9,
+        "lo": 0.0,
+        "hi": 0.0012,
+        "E_MPa": 194267.94277150813,
+        "fit_rows": [
+          4,
+          8
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          13,
+          14
+        ],
+        "yield_MPa": 355.46813888156896,
+        "reasons": []
+      },
+      "auto": {
+        "index": 9,
+        "lo": 0.0,
+        "hi": 0.0012,
+        "E_MPa": 194267.94277150813,
+        "fit_rows": [
+          4,
+          8
+        ],
+        "crossing_status": "unique",
+        "rows": [
+          13,
+          14
+        ],
+        "yield_MPa": 355.46813888156896,
+        "reasons": []
+      }
+    }
+  ],
+  "contrasts": {
+    "TS08": {
+      "conditions_C_per_s": [
+        [
+          23,
+          0.01
+        ],
+        [
+          23,
+          0.001
+        ]
+      ],
+      "counts": [
+        2,
+        3
+      ],
+      "seed": 609,
+      "window": 31,
+      "second_minus_first_MPa": 15.981140438708735,
+      "percentile95_MPa": [
+        13.53446441555883,
+        18.427816461858754
+      ]
+    },
+    "TS11": {
+      "conditions_C_per_s": [
+        [
+          23,
+          0.01
+        ],
+        [
+          100,
+          0.01
+        ]
+      ],
+      "counts": [
+        2,
+        2
+      ],
+      "seed": 609,
+      "window": 31,
+      "second_minus_first_MPa": -3.9814481853306916,
+      "percentile95_MPa": [
+        -6.871269070135554,
+        -1.0916273005258859
+      ]
+    },
+    "TS12": {
+      "conditions_C_per_s": [
+        [
+          23,
+          0.01
+        ],
+        [
+          150,
+          0.01
+        ]
+      ],
+      "counts": [
+        2,
+        3
+      ],
+      "seed": 609,
+      "window": 31,
+      "second_minus_first_MPa": -23.944572846178232,
+      "percentile95_MPa": [
+        -26.50713770976222,
+        -21.38200798259419
+      ]
+    },
+    "TS13": {
+      "conditions_C_per_s": [
+        [
+          23,
+          0.01
+        ],
+        [
+          200,
+          0.01
+        ]
+      ],
+      "counts": [
+        2,
+        2
+      ],
+      "seed": 609,
+      "window": 31,
+      "second_minus_first_MPa": -24.116247893225932,
+      "percentile95_MPa": [
+        -26.91629688280915,
+        -21.31619890364277
+      ]
+    }
+  }
+}

@@ -1,0 +1,1634 @@
+{
+  "kind": "measured",
+  "archive_sha256": "c2bf085333e30cdcd0c318fe0a43eace6ed0ac844f775c6a876808ec9250f84f",
+  "source": "B\u00f6hnke et al., Zenodo 21993433 v2, CC BY-SA 4.0",
+  "specimens": 17,
+  "counts": {
+    "0.6": {
+      "before": {
+        "accepted": 11,
+        "ambiguous": 3,
+        "insufficient": 3
+      },
+      "after": {
+        "accepted": 7,
+        "ambiguous": 3,
+        "conditional": 4,
+        "insufficient": 3
+      }
+    },
+    "0.7": {
+      "before": {
+        "accepted": 7,
+        "ambiguous": 7,
+        "insufficient": 3
+      },
+      "after": {
+        "accepted": 5,
+        "ambiguous": 7,
+        "conditional": 2,
+        "insufficient": 3
+      }
+    },
+    "0.8": {
+      "before": {
+        "accepted": 4,
+        "ambiguous": 10,
+        "insufficient": 3
+      },
+      "after": {
+        "accepted": 4,
+        "ambiguous": 10,
+        "insufficient": 3
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "TS05-1",
+      "first_row": 4,
+      "first_strain": 0.0,
+      "first_MPa": 15.970866666666666,
+      "decisions": {
+        "0.6": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 9,
+            "fit_rows": [
+              4,
+              9
+            ],
+            "E_MPa": 172771.03239630494,
+            "b_MPa": 12.054063608071985,
+            "rows": [
+              15,
+              16
+            ],
+            "yield_MPa": 376.3348950898323
+          },
+          "start": {
+            "label": "start follows segment",
+            "findings": [],
+            "first_row": 4,
+            "first_strain": 0.0,
+            "first_MPa": 15.970866666666666,
+            "preload_MPa": null,
+            "first_step": 0.000213,
+            "noise_MPa": 5.411731869784458,
+            "excess_MPa": -7.198163233746278,
+            "allowed_MPa": 30.10368408053389,
+            "load_at_zero_MPa": 12.054063608071985,
+            "initial_at_least_MPa": 172771.03239630494,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 321 (gap)"
+          ]
+        },
+        "0.7": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 9,
+            "fit_rows": [
+              4,
+              9
+            ],
+            "E_MPa": 172771.03239630494,
+            "b_MPa": 12.054063608071985,
+            "rows": [
+              15,
+              16
+            ],
+            "yield_MPa": 376.3348950898323
+          },
+          "start": {
+            "label": "start follows segment",
+            "findings": [],
+            "first_row": 4,
+            "first_strain": 0.0,
+            "first_MPa": 15.970866666666666,
+            "preload_MPa": null,
+            "first_step": 0.000213,
+            "noise_MPa": 5.411731869784458,
+            "excess_MPa": -7.198163233746278,
+            "allowed_MPa": 30.10368408053389,
+            "load_at_zero_MPa": 12.054063608071985,
+            "initial_at_least_MPa": 172771.03239630494,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 321 (gap)"
+          ]
+        },
+        "0.8": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 321 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TS05-2",
+      "first_row": 4,
+      "first_strain": 0.0,
+      "first_MPa": 21.7692,
+      "decisions": {
+        "0.6": {
+          "before": "accepted",
+          "after": "conditional",
+          "window": {
+            "index": 1,
+            "fit_rows": [
+              5,
+              9
+            ],
+            "E_MPa": 171418.7297038895,
+            "b_MPa": 27.31234147814304,
+            "rows": [
+              15,
+              16
+            ],
+            "yield_MPa": 377.66414848902224
+          },
+          "start": {
+            "label": "steeper start",
+            "findings": [
+              "steeper start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.0,
+            "first_MPa": 21.7692,
+            "preload_MPa": null,
+            "first_step": 0.00016110000000000004,
+            "noise_MPa": 6.365337565882523,
+            "excess_MPa": 10.376465579766005,
+            "allowed_MPa": 33.82402011823424,
+            "load_at_zero_MPa": 27.31234147814304,
+            "initial_at_least_MPa": 171418.7297038895,
+            "unresolved": [
+              {
+                "kind": "steeper than the segment",
+                "lo": 0.0,
+                "hi": 0.00016110000000000004,
+                "rows": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "conditional": {
+            "index": 1,
+            "segment_MPa": 171418.7297038895,
+            "yield_MPa": 377.66414848902224,
+            "rows": [
+              15,
+              16
+            ],
+            "assumes": "segment is the first elastic branch",
+            "unknown_modulus": {
+              "initial_at_least_MPa": 171418.7297038895,
+              "yield_MPa": [
+                296.83433333333335,
+                383.0973333333333
+              ]
+            }
+          },
+          "warnings": [
+            "branch stopped at row 322 (gap)",
+            "first branch \u00b7 steeper start"
+          ]
+        },
+        "0.7": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 322 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        },
+        "0.8": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 322 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TS05-3",
+      "first_row": 4,
+      "first_strain": 0.0,
+      "first_MPa": 1.6276000000000002,
+      "decisions": {
+        "0.6": {
+          "before": "insufficient",
+          "after": "insufficient",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 7 (unloading or duplicate)",
+            "automatic insufficient \u00b7 need five samples per window"
+          ]
+        },
+        "0.7": {
+          "before": "insufficient",
+          "after": "insufficient",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 7 (unloading or duplicate)",
+            "automatic insufficient \u00b7 need five samples per window"
+          ]
+        },
+        "0.8": {
+          "before": "insufficient",
+          "after": "insufficient",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 7 (unloading or duplicate)",
+            "automatic insufficient \u00b7 need five samples per window"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TS05-4",
+      "first_row": 4,
+      "first_strain": 0.0,
+      "first_MPa": 4.679333333333333,
+      "decisions": {
+        "0.6": {
+          "before": "insufficient",
+          "after": "insufficient",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 5 (unloading or duplicate)",
+            "automatic insufficient \u00b7 need five samples per window"
+          ]
+        },
+        "0.7": {
+          "before": "insufficient",
+          "after": "insufficient",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 5 (unloading or duplicate)",
+            "automatic insufficient \u00b7 need five samples per window"
+          ]
+        },
+        "0.8": {
+          "before": "insufficient",
+          "after": "insufficient",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 5 (unloading or duplicate)",
+            "automatic insufficient \u00b7 need five samples per window"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TS05-5",
+      "first_row": 4,
+      "first_strain": 0.0,
+      "first_MPa": 4.781066666666667,
+      "decisions": {
+        "0.6": {
+          "before": "insufficient",
+          "after": "insufficient",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 5 (unloading or duplicate)",
+            "automatic insufficient \u00b7 need five samples per window"
+          ]
+        },
+        "0.7": {
+          "before": "insufficient",
+          "after": "insufficient",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 5 (unloading or duplicate)",
+            "automatic insufficient \u00b7 need five samples per window"
+          ]
+        },
+        "0.8": {
+          "before": "insufficient",
+          "after": "insufficient",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 5 (unloading or duplicate)",
+            "automatic insufficient \u00b7 need five samples per window"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TS08-1",
+      "first_row": 4,
+      "first_strain": 0.0,
+      "first_MPa": 138.9676510067114,
+      "decisions": {
+        "0.6": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 343 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        },
+        "0.7": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 343 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        },
+        "0.8": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 343 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TS08-2",
+      "first_row": 4,
+      "first_strain": 0.0,
+      "first_MPa": 38.30060402684564,
+      "decisions": {
+        "0.6": {
+          "before": "accepted",
+          "after": "conditional",
+          "window": {
+            "index": 0,
+            "fit_rows": [
+              4,
+              9
+            ],
+            "E_MPa": 196195.20207144885,
+            "b_MPa": 33.6039700232823,
+            "rows": [
+              16,
+              17
+            ],
+            "yield_MPa": 392.7871153066919
+          },
+          "start": {
+            "label": "unseen start",
+            "findings": [
+              "unseen start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.0,
+            "first_MPa": 38.30060402684564,
+            "preload_MPa": null,
+            "first_step": 0.00022200000000000006,
+            "noise_MPa": 2.3629118680261065,
+            "excess_MPa": -10.724896589341569,
+            "allowed_MPa": 17.564767646970374,
+            "load_at_zero_MPa": 33.6039700232823,
+            "initial_at_least_MPa": 196195.20207144885,
+            "unresolved": [
+              {
+                "kind": "before the first sample",
+                "lo": -0.0001952168229521618,
+                "hi": 0.0,
+                "rows": [
+                  null,
+                  4
+                ]
+              }
+            ]
+          },
+          "conditional": {
+            "index": 0,
+            "segment_MPa": 196195.20207144885,
+            "yield_MPa": 392.7871153066919,
+            "rows": [
+              16,
+              17
+            ],
+            "assumes": "segment is the first elastic branch",
+            "unknown_modulus": {
+              "initial_at_least_MPa": 196195.20207144885,
+              "yield_MPa": [
+                342.9642953020134,
+                398.57187919463087
+              ]
+            }
+          },
+          "warnings": [
+            "branch stopped at row 344 (gap)",
+            "first branch \u00b7 unseen start"
+          ]
+        },
+        "0.7": {
+          "before": "accepted",
+          "after": "conditional",
+          "window": {
+            "index": 0,
+            "fit_rows": [
+              4,
+              9
+            ],
+            "E_MPa": 196195.20207144885,
+            "b_MPa": 33.6039700232823,
+            "rows": [
+              16,
+              17
+            ],
+            "yield_MPa": 392.7871153066919
+          },
+          "start": {
+            "label": "unseen start",
+            "findings": [
+              "unseen start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.0,
+            "first_MPa": 38.30060402684564,
+            "preload_MPa": null,
+            "first_step": 0.00022200000000000006,
+            "noise_MPa": 2.3629118680261065,
+            "excess_MPa": -10.724896589341569,
+            "allowed_MPa": 17.564767646970374,
+            "load_at_zero_MPa": 33.6039700232823,
+            "initial_at_least_MPa": 196195.20207144885,
+            "unresolved": [
+              {
+                "kind": "before the first sample",
+                "lo": -0.0001952168229521618,
+                "hi": 0.0,
+                "rows": [
+                  null,
+                  4
+                ]
+              }
+            ]
+          },
+          "conditional": {
+            "index": 0,
+            "segment_MPa": 196195.20207144885,
+            "yield_MPa": 392.7871153066919,
+            "rows": [
+              16,
+              17
+            ],
+            "assumes": "segment is the first elastic branch",
+            "unknown_modulus": {
+              "initial_at_least_MPa": 196195.20207144885,
+              "yield_MPa": [
+                342.9642953020134,
+                398.57187919463087
+              ]
+            }
+          },
+          "warnings": [
+            "branch stopped at row 344 (gap)",
+            "first branch \u00b7 unseen start"
+          ]
+        },
+        "0.8": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 344 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TS08-3",
+      "first_row": 4,
+      "first_strain": 0.0,
+      "first_MPa": 88.63412751677852,
+      "decisions": {
+        "0.6": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 344 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        },
+        "0.7": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 344 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        },
+        "0.8": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 344 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TS11-1",
+      "first_row": 4,
+      "first_strain": 0.000334,
+      "first_MPa": 20.122307738201776,
+      "decisions": {
+        "0.6": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 27,
+            "fit_rows": [
+              4,
+              9
+            ],
+            "E_MPa": 175063.64780509225,
+            "b_MPa": -34.130965999492304,
+            "rows": [
+              14,
+              15
+            ],
+            "yield_MPa": 376.59531671832167
+          },
+          "start": {
+            "label": "softer start",
+            "findings": [
+              "softer start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.000334,
+            "first_MPa": 20.122307738201776,
+            "preload_MPa": null,
+            "first_step": 0.00020229999999999998,
+            "noise_MPa": 8.169598463372852,
+            "excess_MPa": 15.503303356475314,
+            "allowed_MPa": 41.53673326479737,
+            "load_at_zero_MPa": -34.130965999492304,
+            "initial_at_least_MPa": 175063.64780509225,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 241 (gap)",
+            "first branch \u00b7 softer start"
+          ]
+        },
+        "0.7": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 241 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        },
+        "0.8": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 241 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TS11-2",
+      "first_row": 4,
+      "first_strain": 0.0002795,
+      "first_MPa": 17.323681297191232,
+      "decisions": {
+        "0.6": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 245 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        },
+        "0.7": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 245 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        },
+        "0.8": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 245 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TS11-3",
+      "first_row": 4,
+      "first_strain": 0.00018965,
+      "first_MPa": 1.5076666070043552,
+      "decisions": {
+        "0.6": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 9,
+            "fit_rows": [
+              4,
+              8
+            ],
+            "E_MPa": 172258.25178280828,
+            "b_MPa": -34.130969570388686,
+            "rows": [
+              15,
+              16
+            ],
+            "yield_MPa": 374.0501136974376
+          },
+          "start": {
+            "label": "softer start",
+            "findings": [
+              "softer start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.00018965,
+            "first_MPa": 1.5076666070043552,
+            "preload_MPa": null,
+            "first_step": 0.00017419999999999998,
+            "noise_MPa": 0.5237639676369275,
+            "excess_MPa": -8.019505395153644,
+            "allowed_MPa": 9.075436866722484,
+            "load_at_zero_MPa": -34.130969570388686,
+            "initial_at_least_MPa": 172258.25178280828,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 236 (gap)",
+            "first branch \u00b7 softer start"
+          ]
+        },
+        "0.7": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 9,
+            "fit_rows": [
+              4,
+              8
+            ],
+            "E_MPa": 172258.25178280828,
+            "b_MPa": -34.130969570388686,
+            "rows": [
+              15,
+              16
+            ],
+            "yield_MPa": 374.0501136974376
+          },
+          "start": {
+            "label": "softer start",
+            "findings": [
+              "softer start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.00018965,
+            "first_MPa": 1.5076666070043552,
+            "preload_MPa": null,
+            "first_step": 0.00017419999999999998,
+            "noise_MPa": 0.5237639676369275,
+            "excess_MPa": -8.019505395153644,
+            "allowed_MPa": 9.075436866722484,
+            "load_at_zero_MPa": -34.130969570388686,
+            "initial_at_least_MPa": 172258.25178280828,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 236 (gap)",
+            "first branch \u00b7 softer start"
+          ]
+        },
+        "0.8": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 9,
+            "fit_rows": [
+              4,
+              8
+            ],
+            "E_MPa": 172258.25178280828,
+            "b_MPa": -34.130969570388686,
+            "rows": [
+              15,
+              16
+            ],
+            "yield_MPa": 374.0501136974376
+          },
+          "start": {
+            "label": "softer start",
+            "findings": [
+              "softer start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.00018965,
+            "first_MPa": 1.5076666070043552,
+            "preload_MPa": null,
+            "first_step": 0.00017419999999999998,
+            "noise_MPa": 0.5237639676369275,
+            "excess_MPa": -8.019505395153644,
+            "allowed_MPa": 9.075436866722484,
+            "load_at_zero_MPa": -34.130969570388686,
+            "initial_at_least_MPa": 172258.25178280828,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 236 (gap)",
+            "first branch \u00b7 softer start"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TS12-1",
+      "first_row": 4,
+      "first_strain": 0.00027915000000000004,
+      "first_MPa": 7.104720614654389,
+      "decisions": {
+        "0.6": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 30,
+            "fit_rows": [
+              5,
+              9
+            ],
+            "E_MPa": 168346.80114364927,
+            "b_MPa": -51.45970858002538,
+            "rows": [
+              14,
+              15
+            ],
+            "yield_MPa": 357.657926313173
+          },
+          "start": {
+            "label": "softer start",
+            "findings": [
+              "softer start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.00027915000000000004,
+            "first_MPa": 7.104720614654389,
+            "preload_MPa": null,
+            "first_step": 0.00022000000000000003,
+            "noise_MPa": 4.16085506120865,
+            "excess_MPa": -14.69868728879154,
+            "allowed_MPa": 24.86919860691255,
+            "load_at_zero_MPa": -51.45970858002538,
+            "initial_at_least_MPa": 168346.80114364927,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "first branch \u00b7 softer start"
+          ]
+        },
+        "0.7": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 30,
+            "fit_rows": [
+              5,
+              9
+            ],
+            "E_MPa": 168346.80114364927,
+            "b_MPa": -51.45970858002538,
+            "rows": [
+              14,
+              15
+            ],
+            "yield_MPa": 357.657926313173
+          },
+          "start": {
+            "label": "softer start",
+            "findings": [
+              "softer start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.00027915000000000004,
+            "first_MPa": 7.104720614654389,
+            "preload_MPa": null,
+            "first_step": 0.00022000000000000003,
+            "noise_MPa": 4.16085506120865,
+            "excess_MPa": -14.69868728879154,
+            "allowed_MPa": 24.86919860691255,
+            "load_at_zero_MPa": -51.45970858002538,
+            "initial_at_least_MPa": 168346.80114364927,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "first branch \u00b7 softer start"
+          ]
+        },
+        "0.8": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 18,
+            "fit_rows": [
+              4,
+              8
+            ],
+            "E_MPa": 159057.67697711717,
+            "b_MPa": -42.36444350347624,
+            "rows": [
+              14,
+              15
+            ],
+            "yield_MPa": 359.0033474315998
+          },
+          "start": {
+            "label": "softer start",
+            "findings": [
+              "softer start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.00027915000000000004,
+            "first_MPa": 7.104720614654389,
+            "preload_MPa": null,
+            "first_step": 0.00022000000000000003,
+            "noise_MPa": 4.16085506120865,
+            "excess_MPa": -10.658847188766721,
+            "allowed_MPa": 24.47102029951415,
+            "load_at_zero_MPa": -42.36444350347624,
+            "initial_at_least_MPa": 159057.67697711717,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "first branch \u00b7 softer start"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TS12-2",
+      "first_row": 4,
+      "first_strain": 0.00045255,
+      "first_MPa": 9.309574475137389,
+      "decisions": {
+        "0.6": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 10,
+            "fit_rows": [
+              4,
+              8
+            ],
+            "E_MPa": 195934.73892549713,
+            "b_MPa": -80.54116303476142,
+            "rows": [
+              14,
+              15
+            ],
+            "yield_MPa": 354.7429851982294
+          },
+          "start": {
+            "label": "softer start",
+            "findings": [
+              "softer start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.00045255,
+            "first_MPa": 9.309574475137389,
+            "preload_MPa": null,
+            "first_step": 0.00013020000000000002,
+            "noise_MPa": 2.6731416571439377,
+            "excess_MPa": -4.253348657687312,
+            "allowed_MPa": 17.962304222172207,
+            "load_at_zero_MPa": -80.54116303476142,
+            "initial_at_least_MPa": 195934.73892549713,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "first branch \u00b7 softer start"
+          ]
+        },
+        "0.7": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit / insufficient strain span"
+          ]
+        },
+        "0.8": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit / insufficient strain span"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TS12-3",
+      "first_row": 4,
+      "first_strain": 0.00010365000000000001,
+      "first_MPa": 0.5323203998700687,
+      "decisions": {
+        "0.6": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 18,
+            "fit_rows": [
+              4,
+              9
+            ],
+            "E_MPa": 173535.72802306822,
+            "b_MPa": -27.720019258253274,
+            "rows": [
+              14,
+              15
+            ],
+            "yield_MPa": 354.9261908322934
+          },
+          "start": {
+            "label": "start follows segment",
+            "findings": [],
+            "first_row": 4,
+            "first_strain": 0.00010365000000000001,
+            "first_MPa": 0.5323203998700687,
+            "preload_MPa": null,
+            "first_step": 0.000259,
+            "noise_MPa": 9.977186807974311,
+            "excess_MPa": -21.412352607355178,
+            "allowed_MPa": 49.57256614286442,
+            "load_at_zero_MPa": -27.720019258253274,
+            "initial_at_least_MPa": 173535.72802306822,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": []
+        },
+        "0.7": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 18,
+            "fit_rows": [
+              4,
+              9
+            ],
+            "E_MPa": 173535.72802306822,
+            "b_MPa": -27.720019258253274,
+            "rows": [
+              14,
+              15
+            ],
+            "yield_MPa": 354.9261908322934
+          },
+          "start": {
+            "label": "start follows segment",
+            "findings": [],
+            "first_row": 4,
+            "first_strain": 0.00010365000000000001,
+            "first_MPa": 0.5323203998700687,
+            "preload_MPa": null,
+            "first_step": 0.000259,
+            "noise_MPa": 9.977186807974311,
+            "excess_MPa": -21.412352607355178,
+            "allowed_MPa": 49.57256614286442,
+            "load_at_zero_MPa": -27.720019258253274,
+            "initial_at_least_MPa": 173535.72802306822,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": []
+        },
+        "0.8": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 0,
+            "fit_rows": [
+              4,
+              8
+            ],
+            "E_MPa": 162900.67742848187,
+            "b_MPa": -23.60896599565642,
+            "rows": [
+              15,
+              16
+            ],
+            "yield_MPa": 356.8430593977303
+          },
+          "start": {
+            "label": "start follows segment",
+            "findings": [],
+            "first_row": 4,
+            "first_strain": 0.00010365000000000001,
+            "first_MPa": 0.5323203998700687,
+            "preload_MPa": null,
+            "first_step": 0.000259,
+            "noise_MPa": 12.781986215263734,
+            "excess_MPa": -18.657874503357316,
+            "allowed_MPa": 61.02844180324703,
+            "load_at_zero_MPa": -23.60896599565642,
+            "initial_at_least_MPa": 162900.67742848187,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": []
+        }
+      }
+    },
+    {
+      "id": "TS13-1",
+      "first_row": 4,
+      "first_strain": 0.0002878,
+      "first_MPa": 20.418962008365984,
+      "decisions": {
+        "0.6": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 9,
+            "fit_rows": [
+              4,
+              8
+            ],
+            "E_MPa": 180199.9835903161,
+            "b_MPa": -38.071844568561445,
+            "rows": [
+              14,
+              15
+            ],
+            "yield_MPa": 355.64874492540366
+          },
+          "start": {
+            "label": "softer start",
+            "findings": [
+              "softer start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.0002878,
+            "first_MPa": 20.418962008365984,
+            "preload_MPa": null,
+            "first_step": 0.000221,
+            "noise_MPa": 6.165562083711466,
+            "excess_MPa": -15.853380836796092,
+            "allowed_MPa": 33.257242908854735,
+            "load_at_zero_MPa": -38.071844568561445,
+            "initial_at_least_MPa": 180199.9835903161,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "first branch \u00b7 softer start"
+          ]
+        },
+        "0.7": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 9,
+            "fit_rows": [
+              4,
+              8
+            ],
+            "E_MPa": 180199.9835903161,
+            "b_MPa": -38.071844568561445,
+            "rows": [
+              14,
+              15
+            ],
+            "yield_MPa": 355.64874492540366
+          },
+          "start": {
+            "label": "softer start",
+            "findings": [
+              "softer start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.0002878,
+            "first_MPa": 20.418962008365984,
+            "preload_MPa": null,
+            "first_step": 0.000221,
+            "noise_MPa": 6.165562083711466,
+            "excess_MPa": -15.853380836796092,
+            "allowed_MPa": 33.257242908854735,
+            "load_at_zero_MPa": -38.071844568561445,
+            "initial_at_least_MPa": 180199.9835903161,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "first branch \u00b7 softer start"
+          ]
+        },
+        "0.8": {
+          "before": "accepted",
+          "after": "accepted",
+          "window": {
+            "index": 9,
+            "fit_rows": [
+              4,
+              8
+            ],
+            "E_MPa": 180199.9835903161,
+            "b_MPa": -38.071844568561445,
+            "rows": [
+              14,
+              15
+            ],
+            "yield_MPa": 355.64874492540366
+          },
+          "start": {
+            "label": "softer start",
+            "findings": [
+              "softer start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.0002878,
+            "first_MPa": 20.418962008365984,
+            "preload_MPa": null,
+            "first_step": 0.000221,
+            "noise_MPa": 6.165562083711466,
+            "excess_MPa": -15.853380836796092,
+            "allowed_MPa": 33.257242908854735,
+            "load_at_zero_MPa": -38.071844568561445,
+            "initial_at_least_MPa": 180199.9835903161,
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "first branch \u00b7 softer start"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TS13-2",
+      "first_row": 4,
+      "first_strain": -2.185e-05,
+      "first_MPa": 18.553454116368023,
+      "decisions": {
+        "0.6": {
+          "before": "accepted",
+          "after": "conditional",
+          "window": {
+            "index": 9,
+            "fit_rows": [
+              5,
+              9
+            ],
+            "E_MPa": 170265.02740648272,
+            "b_MPa": 26.47047586633903,
+            "rows": [
+              14,
+              15
+            ],
+            "yield_MPa": 354.02014903385674
+          },
+          "start": {
+            "label": "steeper start",
+            "findings": [
+              "steeper start",
+              "unseen start"
+            ],
+            "first_row": 4,
+            "first_strain": -2.185e-05,
+            "first_MPa": 18.553454116368023,
+            "preload_MPa": null,
+            "first_step": 0.0001534,
+            "noise_MPa": 0.28972990538736554,
+            "excess_MPa": 4.351222388814826,
+            "allowed_MPa": 8.445477408926912,
+            "load_at_zero_MPa": 22.75018501750738,
+            "initial_at_least_MPa": 189625.26120355204,
+            "unresolved": [
+              {
+                "kind": "before the first sample",
+                "lo": -0.00013081808580704232,
+                "hi": -2.185e-05,
+                "rows": [
+                  null,
+                  4
+                ]
+              },
+              {
+                "kind": "steeper than the segment",
+                "lo": -2.185e-05,
+                "hi": 0.00013155,
+                "rows": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          "conditional": {
+            "index": 9,
+            "segment_MPa": 170265.02740648272,
+            "yield_MPa": 354.02014903385674,
+            "rows": [
+              14,
+              15
+            ],
+            "assumes": "segment is the first elastic branch",
+            "unknown_modulus": {
+              "initial_at_least_MPa": 189625.26120355204,
+              "yield_MPa": [
+                292.4730028041286,
+                352.09089884586575
+              ]
+            }
+          },
+          "warnings": [
+            "branch stopped at row 197 (gap)",
+            "first branch \u00b7 steeper start / unseen start"
+          ]
+        },
+        "0.7": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 197 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        },
+        "0.8": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "branch stopped at row 197 (gap)",
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "TS13-3",
+      "first_row": 4,
+      "first_strain": 0.00026465,
+      "first_MPa": 22.157521760170763,
+      "decisions": {
+        "0.6": {
+          "before": "accepted",
+          "after": "conditional",
+          "window": {
+            "index": 9,
+            "fit_rows": [
+              4,
+              8
+            ],
+            "E_MPa": 194267.94277150813,
+            "b_MPa": -26.86710476450473,
+            "rows": [
+              13,
+              14
+            ],
+            "yield_MPa": 355.46813888156896
+          },
+          "start": {
+            "label": "unseen start",
+            "findings": [
+              "unseen start",
+              "softer start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.00026465,
+            "first_MPa": 22.157521760170763,
+            "preload_MPa": null,
+            "first_step": 0.00013905000000000005,
+            "noise_MPa": 3.2444929036122603,
+            "excess_MPa": 5.386803333942908,
+            "allowed_MPa": 21.235305671356585,
+            "load_at_zero_MPa": -26.86710476450473,
+            "initial_at_least_MPa": 194267.94277150813,
+            "unresolved": [
+              {
+                "kind": "before the first sample",
+                "lo": 0.0,
+                "hi": 0.00026465,
+                "rows": [
+                  null,
+                  4
+                ]
+              }
+            ]
+          },
+          "conditional": {
+            "index": 9,
+            "segment_MPa": 194267.94277150813,
+            "yield_MPa": 355.46813888156896,
+            "rows": [
+              13,
+              14
+            ],
+            "assumes": "segment is the first elastic branch",
+            "unknown_modulus": {
+              "initial_at_least_MPa": 194267.94277150813,
+              "yield_MPa": [
+                297.0524829465226,
+                356.8398199524027
+              ]
+            }
+          },
+          "warnings": [
+            "first branch \u00b7 unseen start / softer start"
+          ]
+        },
+        "0.7": {
+          "before": "accepted",
+          "after": "conditional",
+          "window": {
+            "index": 9,
+            "fit_rows": [
+              4,
+              8
+            ],
+            "E_MPa": 194267.94277150813,
+            "b_MPa": -26.86710476450473,
+            "rows": [
+              13,
+              14
+            ],
+            "yield_MPa": 355.46813888156896
+          },
+          "start": {
+            "label": "unseen start",
+            "findings": [
+              "unseen start",
+              "softer start"
+            ],
+            "first_row": 4,
+            "first_strain": 0.00026465,
+            "first_MPa": 22.157521760170763,
+            "preload_MPa": null,
+            "first_step": 0.00013905000000000005,
+            "noise_MPa": 3.2444929036122603,
+            "excess_MPa": 5.386803333942908,
+            "allowed_MPa": 21.235305671356585,
+            "load_at_zero_MPa": -26.86710476450473,
+            "initial_at_least_MPa": 194267.94277150813,
+            "unresolved": [
+              {
+                "kind": "before the first sample",
+                "lo": 0.0,
+                "hi": 0.00026465,
+                "rows": [
+                  null,
+                  4
+                ]
+              }
+            ]
+          },
+          "conditional": {
+            "index": 9,
+            "segment_MPa": 194267.94277150813,
+            "yield_MPa": 355.46813888156896,
+            "rows": [
+              13,
+              14
+            ],
+            "assumes": "segment is the first elastic branch",
+            "unknown_modulus": {
+              "initial_at_least_MPa": 194267.94277150813,
+              "yield_MPa": [
+                297.0524829465226,
+                356.8398199524027
+              ]
+            }
+          },
+          "warnings": [
+            "first branch \u00b7 unseen start / softer start"
+          ]
+        },
+        "0.8": {
+          "before": "ambiguous",
+          "after": "ambiguous",
+          "window": null,
+          "start": {
+            "label": "no segment",
+            "findings": [],
+            "unresolved": []
+          },
+          "conditional": null,
+          "warnings": [
+            "automatic ambiguous \u00b7 extends beyond early stiffness limit"
+          ]
+        }
+      }
+    }
+  ]
+}

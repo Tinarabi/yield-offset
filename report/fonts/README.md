@@ -1,0 +1,1 @@
+`hand.ttf` holds the Latin letters of [Excalifont](https://plus.excalidraw.com/excalifont) by Excalidraw, SIL Open Font License 1.1, renamed as that licence asks for changed copies. It is used for the handwritten notes on the figures of the report.

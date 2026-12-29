@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Offset crossing</title>
+<style>
+body{font:16px/1.45 system-ui;color:#13374a;margin:2vw auto;width:min(94%,710px)}
+h1{font-size:clamp(1.45rem,5vw,1.9rem);margin:.1em 0}
+h2{font-size:1.2rem;margin:1.2em 0 .25em}
+p{margin:.5em 0}svg{width:100%;display:block}
+label{display:flex;align-items:center;gap:.5em;margin:.4em 0}
+input{flex:1;min-width:60px;height:26px;accent-color:#00645e}
+output{min-width:6em;text-align:right;font-variant-numeric:tabular-nums}
+button{padding:.44em .66em;background:#f7faf9;color:inherit;border:1px solid;font:inherit;cursor:pointer}
+button:disabled{color:#555;cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid #154da1;outline-offset:3px;z-index:2}
+#save{background:#005e58;color:white}#save:disabled{background:#525e60}
+#decision{padding:.65em .8em;border-left:4px solid #136f65;background:#eef7f4}
+#decision.hold{background:#fff4e9;border-color:#a4451c;color:#692907}
+#reading{font-variant-numeric:tabular-nums}#note,#warning{color:#903410}
+#buttons{display:flex;flex-wrap:wrap;gap:.4em}
+#map{display:grid;grid-template-columns:4em repeat(9,minmax(0,1fr));gap:3px;max-width:510px;align-items:center;font-size:.86rem;font-variant-numeric:tabular-nums}
+#map button{aspect-ratio:1;border:1px solid #42605e;padding:0;min-height:24px}
+#map span{text-align:center}#map [aria-pressed=true]{box-shadow:inset 0 0 0 3px #fff;outline:2px solid #0b3436}
+#map [aria-pressed=true]:focus-visible{outline:3px solid #154da1}
+#map .col{writing-mode:vertical-rl;transform:rotate(180deg);justify-self:center}
+#axes{font-weight:600}small{display:block;color:#344b53}
+@media(min-width:570px){#map .col{writing-mode:horizontal-tb;transform:none}}
+@media(max-width:390px){#map{gap:2px;font-size:.77rem;grid-template-columns:3.6em repeat(9,minmax(0,1fr))}}
+</style>
+<h1>Where does the offset line cross?</h1>
+<p id="note"></p>
+<div id="decision"></div>
+<p id="rank"></p>
+<!--curve-->
+<label>Grid lower <input type="range" min="0" max="8" id="a"> <output id="lo"></output></label>
+<label>Grid upper <input type="range" min="0" max="8" id="b"> <output id="hi"></output></label>
+<div aria-live="polite" aria-atomic="true"><p id="reading"></p><p id="warning"></p></div>
+<div id="buttons"><button id="reset">Reset</button><button id="candidate">Show score winner</button><button id="save">Export selection</button></div>
+<h2>Window sensitivity</h2>
+<p id="extent"></p>
+<p id="axes">Strain (%) · lower across → · upper down ↓</p>
+<div id="map" role="group" aria-labelledby="axes"><span>↓ / →</span></div>
+<small>Choose a tile or use the sliders. Arrow keys move between tiles. Each tile announces bounds, crossing status and screening reasons. A manual selection leaves the automatic decision unchanged.</small>
+<script>
+const data=/*data*/, el=id=>document.getElementById(id), cells=data.cells;
+const fmt=x=>x==null?'absent':x.toFixed(2)+' MPa';
+const percent=x=>+(100*x).toFixed(5)+'%';
+const interval=c=>percent(c.lo)+' – '+percent(c.hi);
+const reason=i=>data.reasons[i].join(' · ');
+const rank=cells[data.score_only];
+const accepted=data.auto==null?null:cells[data.auto];
+const values=cells.filter(c=>c?.crossings===1&&!c.reasons.length).map(c=>c.yield_MPa);
+const min=Math.min(...values),max=Math.max(...values);
+el('note').textContent=[data.config.specimen,...data.warnings].join(' · ');
+el('decision').classList.toggle('hold',!accepted);
+el('decision').textContent='Automatic · '+data.status.replaceAll('_',' ')+(accepted?
+ ' · '+fmt(accepted.yield_MPa)+' · rows '+accepted.rows.join('–'):' · no estimate')+
+ ' · '+data.eligible_count+' of '+cells.length+' windows pass the stiffness and fit screens.';
+el('rank').textContent=!rank?'No numerical grid fit.':'Score winner · '+interval(rank)+' · E '+(rank.E_MPa/1000).toFixed(2)+' GPa'+
+ (rank.reasons.length?' · gray band rejected · '+reason(data.score_only):' · passes screen');
+el('extent').textContent=(values.length?'Unique screened crossings range from '+fmt(min)+' to '+fmt(max)+'. Darker tiles give larger values.':'No screened window has a unique crossing.')+
+ ' Gray tiles are rejected, unresolved or invalid. This spread describes window choice only.';
+const span=x=>{const s=document.createElement('span');s.textContent=percent(x).slice(0,-1);el('map').append(s);return s};
+data.lows.forEach(x=>span(x).className='col');
+const buttons=[];
+cells.forEach((c,i)=>{
+ if(i%9===0)span(data.highs[Math.floor(i/9)]);
+ const btn=document.createElement('button');
+ btn.style.background=c?.crossings===1&&!c.reasons.length?'hsl(173 58% '+(88-62*(c.yield_MPa-min)/(max-min||1))+'%)':'#b9c1c6';
+ btn.title=percent(data.lows[i%9])+' – '+percent(data.highs[Math.floor(i/9)])+' · '+
+ (c?c.crossing_status.replaceAll('_',' ')+' · '+fmt(c.yield_MPa):'invalid')+' · '+(reason(i)||'passes screen');
+ btn.setAttribute('aria-label',btn.title);
+ btn.onclick=()=>select(i);
+ btn.onkeydown=e=>{
+  const move={ArrowRight:1,ArrowLeft:-1,ArrowDown:9,ArrowUp:-9}[e.key];
+  if(!move)return;
+  e.preventDefault();
+  const j=i+move;
+  if(!buttons[j]||(Math.abs(move)===1&&Math.floor(j/9)!==Math.floor(i/9)))return;
+  select(j);buttons[j].focus();
+ };
+ el('map').append(btn);buttons.push(btn);
+});
+function select(i){
+ const c=i===null?data.manual:cells[i];
+ const manual=i===null;
+ if(!manual){el('a').value=i%9;el('b').value=Math.floor(i/9)}
+ else {
+  for(const [id,bounds,x] of [['a',data.lows,c.lo],['b',data.highs,c.hi]])
+   el(id).value=bounds.reduce((j,v,k)=>Math.abs(v-x)<Math.abs(bounds[j]-x)?k:j,0);
+ }
+ for(const [id,bounds,key] of [['a',data.lows,'lo'],['b',data.highs,'hi']]){
+  const val=percent(bounds[+el(id).value]);
+  el(id).setAttribute('aria-valuetext',val);
+  el(key).value=val;
+ }
+ buttons.forEach((btn,j)=>{btn.setAttribute('aria-pressed',j===i);btn.tabIndex=j===(i??data.initial??0)?0:-1});
+ for(const id of ['fit','offset','region','root'])el(id).style.display=c?'':'none';
+ el('save').disabled=!c;
+ const name=manual?'Manual reference · '+interval(c):i===data.auto?'Automatic':c?.reasons.length?'Rejected window':'Chosen window';
+ el('reading').textContent=name+' · '+(c?
+ 'Yield '+fmt(c.yield_MPa)+(c.crossings>1?' (multiple, first of '+c.crossings+')':'')+
+ ' · rows '+(c.rows?.join('–')||'—')+' · E '+(c.E_MPa/1000).toFixed(2)+' GPa · n '+c.n+
+ ' · residual RMS '+fmt(c.rms_MPa):'Invalid fit');
+ el('warning').textContent=!c?reason(i):[
+  c.reasons.length?'Screen rejected · '+c.reasons.join(' · '):'',
+  c.crossings!==1?'Unresolved · '+c.crossing_status.replaceAll('_',' '):'',
+  manual?'Manual reference is active. Moving either slider switches to the grid.':''
+ ].filter(Boolean).join(' · ');
+ if(!c)return;
+ el('fit').setAttribute('d',c.paths[0]);el('offset').setAttribute('d',c.paths[1]);
+ el('region').setAttribute('x',c.band[0]);el('region').setAttribute('width',c.band[1]);
+ el('region').setAttribute('fill',c.reasons.length?'#69777b':'#1cab90');
+ el('root').setAttribute('fill',c.reasons.length&&!manual?'#69777b':'#b03e1a');
+ el('fitname').textContent=manual?'Manual fit':c.reasons.length?'Rejected fit, no estimate':c.crossings===1?'Selected fit':'Fit, no unique crossing';
+ el('root').setAttribute('cx',c.point[0]);el('root').setAttribute('cy',c.point[1]);
+ el('save').onclick=()=>{
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(new Blob([JSON.stringify({...data,locked:i,selection:c})],{type:'application/json'}));
+  link.download='selection.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+ };
+}
+el('a').oninput=el('b').oninput=()=>select(+el('a').value+9*el('b').value);
+el('candidate').disabled=!rank;
+el('candidate').onclick=()=>select(data.score_only);
+el('reset').onclick=()=>select(data.manual?null:data.initial);
+el('reset').click();
+</script>
+</html>
